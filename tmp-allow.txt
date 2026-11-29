@@ -22,7 +22,6 @@
 @@||08url.com^
 @@||0a.sk^
 @@||0a0.uk^
-@@||0bs.de^
 @@||0i.is^
 @@||0ln.eu^
 @@||0ln.io^
@@ -143,7 +142,6 @@
 @@||1zr.in^
 @@||1zx.ir^
 @@||2-aclk.net^
-@@||2.gd^
 @@||2.gp^
 @@||2.ht^
 @@||2.ly^
@@ -252,7 +250,6 @@
 @@||3le.ru^
 @@||3lo.gy^
 @@||3ly.com^
-@@||3ly.link^
 @@||3mm.li^
 @@||3name.com^
 @@||3q3.de^
@@ -269,7 +266,6 @@
 @@||4.ly^
 @@||42jump.com^
 @@||42l.fr^
-@@||42url.com^
 @@||45h.it^
 @@||46.fi^
 @@||47.de^
@@ -304,7 +300,6 @@
 @@||4ty.me^
 @@||4uid.com^
 @@||4url.cc^
-@@||4x.si^
 @@||5-aclk.net^
 @@||5-starevents.com^
 @@||5.gp^
@@ -335,7 +330,6 @@
 @@||669988.xyz^
 @@||66biolinks.com^
 @@||67.ink^
-@@||676.su^
 @@||67url.com^
 @@||69run.fun^
 @@||6b.cz^
@@ -349,7 +343,6 @@
 @@||6urls.com^
 @@||7-aclk.net^
 @@||7.ly^
-@@||707.su^
 @@||711.is^
 @@||71a.xyz^
 @@||73.nu^
@@ -413,7 +406,6 @@
 @@||9k.gg^
 @@||9lick.me^
 @@||9link.to^
-@@||9m.no^
 @@||9mp.com^
 @@||9o9.cc^
 @@||9oz.com^
@@ -421,7 +413,6 @@
 @@||9splay.store^
 @@||9u9.de^
 @@||9url.net^
-@@||9vpsta1.com^
 @@||Linux.do^
 @@||a.189.cn^
 @@||a.6mqw.org^
@@ -518,7 +509,6 @@
 @@||abacaxii.com^
 @@||abar.in^
 @@||abbr.site^
-@@||abbrefy.xyz^
 @@||abbreurl.com^
 @@||abbriv.com^
 @@||abbriv.info^
@@ -537,7 +527,6 @@
 @@||abdn.site^
 @@||abe.ma^
 @@||abelinc.me^
-@@||abit.ly^
 @@||ablink.email.etsy.com^
 @@||ablink.mail.parkmobile.io^
 @@||abnb.me^
@@ -548,7 +537,6 @@
 @@||abr.to^
 @@||abre-videos.cdn1122.com^
 @@||abre.ae^
-@@||abre.ai^
 @@||abre.pub^
 @@||abrir.link^
 @@||abroad-links.com^
@@ -593,7 +581,6 @@
 @@||acortar.link^
 @@||acrt.us^
 @@||acs.m.taobao.com^
-@@||acsafrica.co.za^
 @@||acstatic-dun.126.net^
 @@||act-webstatic.hoyoverse.com^
 @@||act.com^
@@ -736,7 +723,6 @@
 @@||adurly.cc^
 @@||adv.li^
 @@||adv.pe^
-@@||advartiso.com^
 @@||advisable.link^
 @@||advise.gallup.com^
 @@||advmyc.com^
@@ -859,7 +845,6 @@
 @@||alitems.co^
 @@||alitems.site^
 @@||allamericanpatriots.com^
-@@||allbio.link^
 @@||alldomainwhois.xyz^
 @@||alli.pub^
 @@||allinonetab.com^
@@ -944,7 +929,6 @@
 @@||analyticslinker.ovh^
 @@||anbisu.com^
 @@||anch.co^
-@@||anchorurl.cloud^
 @@||ancstry.me^
 @@||and.ee^
 @@||anda.li^
@@ -1182,7 +1166,6 @@
 @@||aspen.li^
 @@||aspireinstallations.live^
 @@||asq.kr^
-@@||asset-cdn.dev^
 @@||asset.deme-group.com^
 @@||assets-www.xbox.com^
 @@||assets.cnblogs.com^
@@ -1402,7 +1385,6 @@
 @@||be6.in^
 @@||beacon.bcn.to^
 @@||beacons.ai^
-@@||beam.to^
 @@||beats.is^
 @@||beautyfitnesshealth.com^
 @@||bec.ltd^
@@ -1459,7 +1441,6 @@
 @@||biastonu.com^
 @@||bibl.es^
 @@||bicdvv.com^
-@@||bidiurl.com^
 @@||bidminer.com^
 @@||bidobido.xyz^
 @@||bidsforkids.org^
@@ -1682,7 +1663,6 @@
 @@||boldphoto.link^
 @@||bolstr.online^
 @@||boltsly.com^
-@@||bom.so^
 @@||bom88.store^
 @@||bonai.re^
 @@||bonap.it^
@@ -1718,7 +1698,6 @@
 @@||bpapi.apple.com^
 @@||bpjames.com^
 @@||bpk.id^
-@@||bpl.kr^
 @@||bpo.cloud^
 @@||br4.in^
 @@||bra.lu^
@@ -1728,7 +1707,6 @@
 @@||brandlink.me^
 @@||bravo.ly^
 @@||bravos.life^
-@@||bre.is^
 @@||breaknewz.com^
 @@||brendan.fyi^
 @@||breu.cpnl.cat^
@@ -1930,7 +1908,6 @@
 @@||cart.mn^
 @@||cartisbikur.com^
 @@||casale-match.dotomi.com^
-@@||casashort.live^
 @@||cash4share.com^
 @@||cashurl.win^
 @@||casinoaktif.xyz^
@@ -2051,7 +2028,6 @@
 @@||ceyss.link^
 @@||cf.aliyun.com^
 @@||cf2.me^
-@@||cfg.me^
 @@||cfh.li^
 @@||cfl.re^
 @@||cfre.in^
@@ -2117,7 +2093,6 @@
 @@||cisn.co^
 @@||cit.to^
 @@||citi.asia^
-@@||citly.me^
 @@||cityreach.in^
 @@||cius.in^
 @@||civ.link^
@@ -2563,10 +2538,8 @@
 @@||cur.lv^
 @@||curl.im^
 @@||curl.pk^
-@@||curl.ro^
 @@||curlm.in^
 @@||curlmin.com^
-@@||curryfielddistribution.com^
 @@||curt.wiz.co^
 @@||curts.me^
 @@||curturl.net^
@@ -2613,7 +2586,6 @@
 @@||cuts-url.com^
 @@||cuts.al^
 @@||cuts.kr^
-@@||cuts2.com^
 @@||cutt.al^
 @@||cutt.cx^
 @@||cutt.eu^
@@ -3112,7 +3084,6 @@
 @@||ecra.se^
 @@||ect.to^
 @@||ed.gr^
-@@||ed.tc^
 @@||edch.me^
 @@||edfiz.com^
 @@||edfplo.com^
@@ -3234,7 +3205,6 @@
 @@||enter.bestbody.com.au^
 @@||enter.id.vn^
 @@||entm.ag^
-@@||envs.sh^
 @@||eohelp.link^
 @@||eonlnm.com^
 @@||eonlnq.com^
@@ -3333,7 +3303,6 @@
 @@||ezlc.net^
 @@||ezlinkad.com^
 @@||ezlinkcloaker.com^
-@@||ezstat.ru^
 @@||ezurl.cc^
 @@||ezurl.co^
 @@||ezwashing.com^
@@ -3506,7 +3475,6 @@
 @@||flowus.cn^
 @@||flp.ai^
 @@||flpl.us^
-@@||flq.us^
 @@||flrt.me^
 @@||fltr.ai^
 @@||fltx.io^
@@ -3608,7 +3576,6 @@
 @@||fvrr.co^
 @@||fvs.io^
 @@||fw.ax^
-@@||fwb4me.us^
 @@||fwd-2.com^
 @@||fwd4.me^
 @@||fwdme.info^
@@ -3822,7 +3789,6 @@
 @@||glmr.co^
 @@||glnk.io^
 @@||glo.bo^
-@@||glo.wf^
 @@||glob.li^
 @@||globalclicklab.com^
 @@||globargains.com^
@@ -3839,7 +3805,6 @@
 @@||gmlft.co^
 @@||gmqr.ch^
 @@||gmwd.us^
-@@||gmy.su^
 @@||gn.am^
 @@||gnam.me^
 @@||gnm.li^
@@ -3996,7 +3961,6 @@
 @@||gogoto.me^
 @@||goink.me^
 @@||goitb.id^
-@@||gol.to^
 @@||goldn.cc^
 @@||golink.bio^
 @@||golink.one^
@@ -4173,7 +4137,6 @@
 @@||halloit.eu^
 @@||halobet.digital^
 @@||hamvf.com^
-@@||han.gl^
 @@||hanaco.jp^
 @@||hanada.info^
 @@||handcounting.com^
@@ -4274,7 +4237,6 @@
 @@||hisc.app^
 @@||histori.ca^
 @@||hit.kg^
-@@||hitlap.com^
 @@||hitomi.la^
 @@||hiturl.at^
 @@||hive.arf.dev^
@@ -4489,7 +4451,6 @@
 @@||idtag.id^
 @@||idv-prod1.apple.com^
 @@||idv.cdn-apple.com^
-@@||idz-do.pl^
 @@||iea.li^
 @@||ieg.li^
 @@||iembelleze.com^
@@ -4592,7 +4553,6 @@
 @@||imgus.cc^
 @@||imh.s2.qa1.exacttarget.com^
 @@||imlcc.link^
-@@||imo-call.shop^
 @@||imo.cx^
 @@||imp.i104546.net^
 @@||imp.i114863.net^
@@ -4705,9 +4665,7 @@
 @@||ipgraber.ru^
 @@||ipidmv.com^
 @@||ipkill.org^
-@@||iplog.co^
 @@||iplog.link^
-@@||iplogger.cn^
 @@||iplogger.co^
 @@||iplogger.com^
 @@||iplogger.info^
@@ -4740,7 +4698,6 @@
 @@||iservice.10010.com^
 @@||ishort.in^
 @@||ishortie.com^
-@@||ishortify.com^
 @@||ishortn.ink^
 @@||ishorturl.com^
 @@||ishorturl.net^
@@ -4986,7 +4943,6 @@
 @@||kagca.link^
 @@||kagson.com^
 @@||kaitect.com^
-@@||kamo.es^
 @@||kamozshomecatalog.com^
 @@||kannn.me^
 @@||kaos.link^
@@ -4997,7 +4953,6 @@
 @@||kask.us^
 @@||kata.to^
 @@||katespadesneakpeek.com^
-@@||katzr.net^
 @@||kav.site^
 @@||kave.to^
 @@||kaz.sk^
@@ -5027,7 +4982,6 @@
 @@||kf.org^
 @@||kfd.pl^
 @@||kfrc.co^
-@@||kfurl.cn^
 @@||kg.games^
 @@||kgs.link^
 @@||kgs.yt^
@@ -5063,7 +5017,6 @@
 @@||kjd.us^
 @@||kjimg10.360buyimg.com^
 @@||kk.rs^
-@@||kkc.tech^
 @@||kkday.me^
 @@||kkne.ws^
 @@||kko.to^
@@ -5104,7 +5057,6 @@
 @@||klni.tr^
 @@||klpt.io^
 @@||kmcpwe.online^
-@@||kmi.mobi^
 @@||kmjep.biz^
 @@||kn-t.net^
 @@||knet.cn^
@@ -5263,7 +5215,6 @@
 @@||l36.update.netease.com^
 @@||l4y.io^
 @@||l6dh.xyz^
-@@||l8.nu^
 @@||l8r.it^
 @@||l9.fr^
 @@||l9k.net^
@@ -5529,7 +5480,6 @@
 @@||link.zhdk.ch^
 @@||link.zhihu.com^
 @@||link1.li^
-@@||link1s.com^
 @@||link1s.net^
 @@||link1s.top^
 @@||link2.it^
@@ -5787,6 +5737,7 @@
 @@||linkslice.vercel.app^
 @@||linksm.tech^
 @@||linksmail.geosolinc.com^
+@@||linksminify.com^
 @@||linksnapro.com^
 @@||linksnip.me^
 @@||linkspasson.com^
@@ -5814,7 +5765,6 @@
 @@||linktop.site^
 @@||linktr.ee^
 @@||linktrack.ihsansoloads.com^
-@@||linktrap.co^
 @@||linktw.in^
 @@||linkulb.com^
 @@||linkunshorten.com^
@@ -5826,9 +5776,7 @@
 @@||linkverkorten.com^
 @@||linkvertise.com^
 @@||linkvertise.net^
-@@||linkvip88.org^
 @@||linkvp.com^
-@@||linkvs.com^
 @@||linkwede.vip^
 @@||linkwizz.com^
 @@||linkxl.de^
@@ -5929,7 +5877,6 @@
 @@||lnk.ke^
 @@||lnk.mcla.edu^
 @@||lnk.news^
-@@||lnk.sk^
 @@||lnk.to^
 @@||lnk.tu-bs.de^
 @@||lnk.vn^
@@ -6090,7 +6037,6 @@
 @@||lynk.la^
 @@||lynkat.net^
 @@||lynkflow.me^
-@@||lynki.link^
 @@||lynkme.bio^
 @@||lynko.in^
 @@||lynks.in^
@@ -6455,7 +6401,6 @@
 @@||mightyurl.mightyscripts.xyz^
 @@||migre.me^
 @@||mii.pm^
-@@||mikale.me^
 @@||mikgr.si^
 @@||milc.io^
 @@||millhive.co.uk^
@@ -6827,7 +6772,6 @@
 @@||mtws.cc^
 @@||mtxt.xyz^
 @@||muangay.info^
-@@||mub.me^
 @@||mucho.li^
 @@||muj.me^
 @@||mullin.ax^
@@ -6903,7 +6847,6 @@
 @@||mylinksentry.com^
 @@||mylinktap.com^
 @@||mylm.it^
-@@||mylnk.bio^
 @@||mylnk.net^
 @@||mylnks.xyz^
 @@||mylt.tv^
@@ -7106,7 +7049,6 @@
 @@||nkxe.com^
 @@||nlab.cg^
 @@||nlc.mobi^
-@@||nlink.at^
 @@||nmrk.re^
 @@||nmw.news^
 @@||nnd.media^
@@ -7171,7 +7113,6 @@
 @@||nudge.us^
 @@||nukwf.com^
 @@||nullib.com^
-@@||nullrefer.com^
 @@||nullx.net^
 @@||num.to^
 @@||nus.edu^
@@ -7253,7 +7194,6 @@
 @@||okniu.com^
 @@||oknovx.com^
 @@||okok.fr^
-@@||okshort.net^
 @@||okt.to^
 @@||oktobet.win^
 @@||okurl.me^
@@ -7394,7 +7334,6 @@
 @@||oui.li^
 @@||ouiasso.com^
 @@||oukisj.com^
-@@||oundhertobeconsist.org^
 @@||ouo.io^
 @@||ouo.press^
 @@||ouoi.in^
@@ -7534,7 +7473,6 @@
 @@||passport.weibo.com^
 @@||passport.yuewen.com^
 @@||past.is^
-@@||paste.ee^
 @@||pastiberkahh.com^
 @@||pastidibantu.com^
 @@||pastidubai1.com^
@@ -7548,7 +7486,6 @@
 @@||patchwiki.biligame.com^
 @@||paths.to^
 @@||pathslab.com^
-@@||paut.to^
 @@||pay.bilibili.com^
 @@||pay.openspeech.cn^
 @@||pay.remesita.com^
@@ -7737,7 +7674,6 @@
 @@||pntrac.com^
 @@||pntrack.com^
 @@||po.st^
-@@||pocolink.com^
 @@||pod.fo^
 @@||podman.io^
 @@||poeurl.com^
@@ -7777,7 +7713,6 @@
 @@||postsign.docusign.com^
 @@||posu.cc^
 @@||poszlink.com^
-@@||potong.co^
 @@||powerapplinks.com^
 @@||poy.one^
 @@||pp.cr^
@@ -7810,7 +7745,6 @@
 @@||premierbet.live^
 @@||preml.ge^
 @@||prendre-rendezvous.com^
-@@||prephe.ro^
 @@||pressthis.link^
 @@||preview-jupiter.sys.miui.com^
 @@||prf.hn^
@@ -7875,7 +7809,6 @@
 @@||psafe.com^
 @@||psafe.ly^
 @@||pse.is^
-@@||psee.io^
 @@||psfl.in^
 @@||psh.li^
 @@||psmi.info^
@@ -7931,7 +7864,6 @@
 @@||px.a8.net^
 @@||pxf.io^
 @@||pxgo.net^
-@@||pxl.fm^
 @@||pxl.leads.su^
 @@||pxlcrv.co^
 @@||pxlfy.me^
@@ -7998,7 +7930,6 @@
 @@||qqvip-web.cdn-go.cn^
 @@||qr-code-generator.com^
 @@||qr-code.click^
-@@||qr-codes.io^
 @@||qr-in.com^
 @@||qr-man.com^
 @@||qr-th.com^
@@ -8151,7 +8082,6 @@
 @@||r3---sn-2x3elnel.gvt1-cn.com^
 @@||r3---sn-2x3elnes.gvt1-cn.com^
 @@||r3---sn-npoe7nsl.gvt1.com^
-@@||r303.de^
 @@||r4---sn-npoldn7s.gvt1.com^
 @@||r4u.in^
 @@||r8z.cn^
@@ -8193,7 +8123,6 @@
 @@||rbtly.com^
 @@||rbtxt.com^
 @@||rbx-hyperlink.vercel.app^
-@@||rbx-url.com^
 @@||rbxurl.pro^
 @@||rcfsu.com^
 @@||rch.lt^
@@ -8311,7 +8240,6 @@
 @@||redtolnk.com^
 @@||redu.it^
 @@||reduced.to^
-@@||reducelnk.com^
 @@||reel.io^
 @@||reelsdownload.net^
 @@||ref.gs^
@@ -8355,7 +8283,6 @@
 @@||repbourne.com^
 @@||repcandelora.com^
 @@||replug.io^
-@@||replug.link^
 @@||report.taptapdada.com^
 @@||reppiscopo.com^
 @@||repyaccarino.com^
@@ -8456,7 +8383,6 @@
 @@||rozhl.as^
 @@||rpd.ink^
 @@||rpf.io^
-@@||rplg.co^
 @@||rptl.io^
 @@||rpxl.me^
 @@||rq.fyi^
@@ -8623,7 +8549,6 @@
 @@||s3.voicecloud.cn^
 @@||s3plus-img.meituan.net^
 @@||s3plus.meituan.net^
-@@||s3r.io^
 @@||s3vip.tw^
 @@||s3w.net^
 @@||s4.exacttarget.com^
@@ -9024,7 +8949,6 @@
 @@||shorten.ee^
 @@||shorten.fyi^
 @@||shorten.gg^
-@@||shorten.is^
 @@||shorten.pro^
 @@||shorten.rest^
 @@||shorten.teknik.io^
@@ -9063,7 +8987,6 @@
 @@||shortenr.de^
 @@||shortenurl.app^
 @@||shortenurl.org^
-@@||shortenurls.eu^
 @@||shortenwe.com^
 @@||shortenworld.com^
 @@||shortenx.com^
@@ -9186,7 +9109,6 @@
 @@||shortturl.co^
 @@||shorturl-frontend-lac.vercel.app^
 @@||shorturl.ac^
-@@||shorturl.asia^
 @@||shorturl.at^
 @@||shorturl.az^
 @@||shorturl.best^
@@ -9269,7 +9191,6 @@
 @@||shrinkme.org^
 @@||shrinkme.pro^
 @@||shrinkme.site^
-@@||shrinkme.top^
 @@||shrinkme.us^
 @@||shrinkme.vip^
 @@||shrinkr.io^
@@ -9570,7 +9491,6 @@
 @@||sniplytics.com^
 @@||snipmojo.com^
 @@||snipp.dev^
-@@||snipqr.com^
 @@||snipr.com^
 @@||snipurl.com^
 @@||snipurl.net^
@@ -9996,7 +9916,6 @@
 @@||swscan.apple.com^
 @@||swsig.com^
 @@||swsig.de^
-@@||swtt.cc^
 @@||sxyprn.life^
 @@||sy.pe^
 @@||sy.to^
@@ -10353,7 +10272,6 @@
 @@||tiny.one^
 @@||tiny.outlier.ai^
 @@||tiny.pl^
-@@||tiny.sg^
 @@||tiny.sm^
 @@||tiny.tw^
 @@||tiny.us^
@@ -10725,7 +10643,6 @@
 @@||trk.mg.aadvantageeshopping.com^
 @@||trk.musvccustom.net^
 @@||trk.nomadzdigital.com^
-@@||trk.outbizz.com^
 @@||trk.rdrclp.com^
 @@||trk.specialized.com^
 @@||trk.sveltelinks.com^
@@ -10734,7 +10651,6 @@
 @@||trk.vibebusi.com^
 @@||trk.wavezw.com^
 @@||trk.wewotrk.com^
-@@||trk.zaptk.com^
 @@||trk2.genieshopping.com^
 @@||trk24.com^
 @@||trkn.us^
@@ -10844,7 +10760,6 @@
 @@||twirl.otee.dev^
 @@||twishx.com^
 @@||twitspin.win^
-@@||twitterpan.com^
 @@||twitthis.com^
 @@||twiturl.de^
 @@||twixar.com^
@@ -10886,7 +10801,6 @@
 @@||tzbiolinks.com^
 @@||tzu.to^
 @@||tzv.my^
-@@||u-link.asia^
 @@||u.10010.cn^
 @@||u.163.com^
 @@||u.g0.to^
@@ -10972,7 +10886,6 @@
 @@||umbe.io^
 @@||ume.la^
 @@||umelink.net^
-@@||uminify.com^
 @@||uml.mx^
 @@||umlib.us^
 @@||umswy.com^
@@ -11183,7 +11096,6 @@
 @@||url777x.com^
 @@||url77xx.com^
 @@||url7x.com^
-@@||url84.com^
 @@||url88.online^
 @@||url9467.comms-2.zoopla.co.uk^
 @@||urla.ru^
@@ -11212,7 +11124,6 @@
 @@||urlcut.at^
 @@||urlcut.ch^
 @@||urlcut.com^
-@@||urlday.cc^
 @@||urlday.com^
 @@||urldeclic.com^
 @@||urldn.com^
@@ -11235,7 +11146,6 @@
 @@||urlhub.ai^
 @@||urlhum.com^
 @@||urli.ai^
-@@||urli.info^
 @@||urlies.com^
 @@||urlified.com^
 @@||urlify-orcin.vercel.app^
@@ -11274,7 +11184,6 @@
 @@||urlo12x.com^
 @@||urlot.com^
 @@||urlpi.com^
-@@||urlplus.net^
 @@||urlpoints.com^
 @@||urlq.com^
 @@||urlr.me^
@@ -11283,7 +11192,6 @@
 @@||urlroot.com^
 @@||urlrw.com^
 @@||urls-short.de^
-@@||urls-shortener.eu^
 @@||urls.ae^
 @@||urls.aikeeda.com^
 @@||urls.by^
@@ -11596,7 +11504,6 @@
 @@||vivir.pro^
 @@||vivo.tl^
 @@||vivoldi.com^
-@@||vix.cx^
 @@||vjadd.biz^
 @@||vjav.com^
 @@||vjav0.ahcdn.com^
@@ -11687,7 +11594,6 @@
 @@||w.wiki^
 @@||w09.ru^
 @@||w0o.de^
-@@||w0of-woof.com^
 @@||w1p.fr^
 @@||w2link.com^
 @@||w2u.io^
@@ -11726,7 +11632,6 @@
 @@||wasapbro.com^
 @@||watti.me^
 @@||watva.org^
-@@||wavesnetwork.dev^
 @@||waveurl.net^
 @@||way.to^
 @@||waysto.be^
@@ -12161,7 +12066,6 @@
 @@||xn--a-4ka.eu^
 @@||xn--bj0bm0rf3a.xn--bm4b52j.com^
 @@||xn--cp3a08l.com^
-@@||xn--jvrr59b7kt3rm.com^
 @@||xn--k28h.tk^
 @@||xn--ka-uja.fr^
 @@||xn--l6qx3l9s1a.com^
@@ -12204,12 +12108,10 @@
 @@||xt3.me^
 @@||xtglinks.com^
 @@||xth.me^
-@@||xtr.bz^
 @@||xtre.me^
 @@||xub.me^
 @@||xuo.us^
 @@||xurl.at^
-@@||xurl.es^
 @@||xurl.jp^
 @@||xurl302.top^
 @@||xut.io^
@@ -12247,7 +12149,6 @@
 @@||yaoi.link^
 @@||yap.im^
 @@||yas.fyi^
-@@||yaso.su^
 @@||yatesinspayments.com^
 @@||yatradham.net^
 @@||yau.sh^
@@ -12276,7 +12177,6 @@
 @@||yidbio.com^
 @@||yigza.com^
 @@||yiii.de^
-@@||yip.su^
 @@||yji.tw^
 @@||ykbofo.com^
 @@||ylg.org^
@@ -12354,7 +12254,6 @@
 @@||yvjycr.com^
 @@||yweb.com^
 @@||ywupiz.com^
-@@||yww.uy^
 @@||yx.si^
 @@||yx195.cc^
 @@||yxayef.com^
@@ -12492,7 +12391,6 @@
 @@||zrghosting.com^
 @@||zrhjmu.com^
 @@||zrpl.ir^
-@@||zrr.kr^
 @@||zshort.io^
 @@||zshort.net^
 @@||zshorten.com^
