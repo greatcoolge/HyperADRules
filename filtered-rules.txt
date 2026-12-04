@@ -1021,6 +1021,7 @@ adm.to
 admarkt.kleinanzeigen.de
 admd.ink
 admdownload.adobe.com
+admediacore.com
 admin-official.line.me
 admin.blog.naver.com
 admin.brightcove.com
@@ -1070,12 +1071,14 @@ adscendmedia.com
 adservice.google.ae
 adservice.google.at
 adservice.google.ca
+adservice.google.cc
 adservice.google.ch
 adservice.google.co.id
 adservice.google.co.il
 adservice.google.co.in
 adservice.google.co.jp
 adservice.google.co.kr
+adservice.google.co.ma
 adservice.google.co.th
 adservice.google.co.uk
 adservice.google.co.za
@@ -1104,6 +1107,7 @@ adservice.google.hr
 adservice.google.hu
 adservice.google.ie
 adservice.google.it
+adservice.google.li
 adservice.google.lt
 adservice.google.nl
 adservice.google.no
@@ -2548,6 +2552,7 @@ app.xiaomi.com
 app.zhuanzhuan.com
 app1a.gateway.portal.outreach.io
 app1a.outreach.io
+app1b.outreach.io
 app1c.gateway.portal.outreach.io
 app1c.outreach.io
 app1e.gateway.portal.outreach.io
@@ -2557,7 +2562,6 @@ app1f.outreach.io
 app2.salesmanago.pl
 app2a.gateway.portal.outreach.io
 app2a.outreach.io
-app2b.outreach.io
 app2c.gateway.portal.outreach.io
 app2c.outreach.io
 app3.salesmanago.pl
@@ -3100,6 +3104,7 @@ banners.funimation.com
 banners.livepartners.com
 banners.spiceworks.com
 baoyung.com
+bapi-01.moengage.com
 bapi-02.moengage.com
 bapi-04.moengage.com
 bapi.flipboard.com
@@ -4818,7 +4823,6 @@ click.members.nra.org
 click.mfilter.net
 click.mlsend.com
 click.myctm.canadiantire.ca
-click.mz.simba.taobao.com
 click.o.delta.com
 click.ps
 click.pstmrk.it
@@ -5648,6 +5652,7 @@ cydia.saurik.com.cdngc.net
 cygwin.com
 cyonix.to
 cyrmp.com
+cyte.in
 cyunz.com
 cz.playstation.com
 cz.wikipedia.com
@@ -6632,7 +6637,6 @@ edge-enterprise.activity.windows.com
 edge-eu.customer.io
 edge-mqtt.facebook.com
 edge-weighted.api.brightcove.com
-edge-west.customer.io
 edge.activity.windows.com
 edge.api.brightcove.com
 edge.microsoft.com
@@ -7822,7 +7826,6 @@ gacora.biz
 gacorbos.me
 gacortangandewa.com
 gacortexas.co
-gacortexas.org
 gafee.net
 gaftrad.com
 gall.dcinside.com
@@ -9751,6 +9754,7 @@ imgcf.chia-anime.tv
 imgix.net
 imgix.ranker.com
 imgnode.gtimg.cn
+imgo.cc
 imgs.signifyd.com
 imgs.xkcd.com
 imgservices-1252317822.image.myqcloud.com
@@ -9765,7 +9769,6 @@ imop.com
 imp.i104546.net
 imp.i114863.net
 imp.i116503.net
-imp.i182465.net
 imp.i201009.net
 imp.i215020.net
 imp.i254217.net
@@ -12323,7 +12326,6 @@ mac.xunlei.com
 macanplay.click
 macau123.link
 maccms.com
-machb.org
 machess.org
 mackeeper.com
 macmillandictionary.com
@@ -12949,7 +12951,6 @@ mkto-ab250167.com
 mkto-ab290138.com
 mkto-ab300013.com
 mkto-ab300154.com
-mkto-ab310056.com
 mkto-ab320182.com
 mkto-ab330018.com
 mkto-ab350122.com
@@ -12972,6 +12973,7 @@ mkto-ab500098.com
 mkto-ab530057.com
 mkto-ab540143.com
 mkto-ab550041.com
+mkto-ab550140.com
 mkto-ab560068.com
 mkto-ab570052.com
 mkto-ab570128.com
@@ -12987,9 +12989,7 @@ mkto-ab690132.com
 mkto-abc0114.com
 mkto-abc0203.com
 mkto-abj0022.com
-mkto-abm0229.com
 mkto-cs0007.com
-mkto-d0064.com
 mkto-d0071.com
 mkto-e0126.com
 mkto-e0339.com
@@ -13051,12 +13051,14 @@ mkto-sj180011.com
 mkto-sj190094.com
 mkto-sj190104.com
 mkto-sj200201.com
+mkto-sj210057.com
 mkto-sj210111.com
 mkto-sj210146.com
 mkto-sj210170.com
 mkto-sj220121.com
 mkto-sj220192.com
 mkto-sj240021.com
+mkto-sj250062.com
 mkto-sj270078.com
 mkto-sj270080.com
 mkto-sj290040.com
@@ -13073,6 +13075,7 @@ mkto-sjg0030.com
 mkto-sjh0084.com
 mkto-sjh0178.com
 mkto-sji0183.com
+mkto-sjo0288.com
 mkto-sn020063.com
 mkto-test.com
 mkto-trk.cisco.com
@@ -13556,7 +13559,6 @@ n0va.mihoyo.com
 n28.it
 n2l.me
 n2s.us
-n3y.ir
 n6.net
 n66d.com
 n7i.cn
@@ -16017,7 +16019,6 @@ redirect.stripe2.prod.experiment.routing.cloudfront.aws.a2z.com
 redirect.tracify.ai
 redirect.viglink.com
 redirect.wip4.adobe.com
-redirect251.tagcommander.com
 redirect271.tagcommander.com
 redirect28.tagcommander.com
 redirect33.tagcommander.com
@@ -16769,7 +16770,6 @@ scanquickly.com
 scanulator.com
 scay.cc
 scbet88vvip.org
-scbetgacorr.org
 sccden.spot.im
 scd.tips
 scdn.co
@@ -17505,7 +17505,6 @@ shorturl.az
 shorturl.best
 shorturl.biz
 shorturl.click
-shorturl.co.id
 shorturl.com
 shorturl.dev
 shorturl.fm
@@ -18803,6 +18802,7 @@ suite6.emarsys.net
 suite60.emarsys.net
 suite63-cf.emarsys.net
 suite63.emarsys.net
+suite67-cf.emarsys.net
 suite7-cf.emarsys.net
 suite7.emarsys.net
 suite8.emarsys.net
@@ -19052,7 +19052,6 @@ t.neory-tm.net
 t.ow.ly
 t.paypal.com
 t.purch.com
-t.sidekickopen00-eu1.com
 t.sidekickopen05-eu1.com
 t.sidekickopen07-eu1.com
 t.sidekickopen07.com
@@ -19476,6 +19475,7 @@ tigger-citadel.touchtype-fluency.com
 tighturl.com
 tiis.cc
 tik.la
+tik.lat
 tik.lol
 tik.so
 tiklagit.net
@@ -19548,6 +19548,7 @@ tinyfy.io
 tinyfy.me
 tinygo.co
 tinygo.net
+tinygo.pro
 tinyl.co
 tinyl.ink
 tinyl.io
@@ -19992,7 +19993,6 @@ trimlink.ai
 trimlink.co.uk
 trimlink.net
 trimlynk.com
-trimm.link
 trimmer.to
 trimrly.com
 trims.me
@@ -20183,6 +20183,7 @@ tw.uy
 tw.weibo.com
 tw03a159.sandai.net
 twb.nz
+tweetable.link
 tweetburner.com
 twemoji.maxcdn.com
 twentyonepilots.fit
@@ -21834,7 +21835,6 @@ wistia.net
 wit.to
 witchervault.ign.com
 withtask.com
-witly.online
 wiwir.cc
 wix.com
 wixapps.net
@@ -23794,6 +23794,7 @@ youbora.com
 youboranqs01.com
 youdao.com
 youdata.163.com
+youfap.me
 youku.com
 youlink.to
 youlinks.com.au
