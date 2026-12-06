@@ -1176,6 +1176,7 @@ affectit.cloud
 affiliate-program.amazon.com
 affiliate.api.rakuten.com.tw
 affiliate.hitbtc.com
+affiliate.logitravel.com
 affiliate.twitch.tv
 affiliate44.com
 affiliatefuture.com
@@ -7168,6 +7169,7 @@ fakecell.sys.miui.com
 fal.cn
 fam.ag
 familydollar.com
+famousurl.com
 famu.cc
 fan.twitch.tv
 fanat.ua
@@ -7542,6 +7544,7 @@ forsakenx.live
 fortheinfo.net
 fortune-mag.line.me
 fortune.com
+fortunium.xyz
 forum.avast.com
 forum.bit.ly
 forum.dirtywarez.com
@@ -15859,6 +15862,7 @@ ransomwaretracker.abuse.ch
 rantenah.com
 ranvz.co
 rapidgator.net
+rapidsend.cfd
 rapidshare.com
 rapidvid.to
 rapidvideo.com
@@ -17273,6 +17277,7 @@ short-link.co
 short-link.me
 short-link.net
 short-ly.co
+short-me.me
 short-url.co
 short-url.link
 short-url.org
@@ -17982,6 +17987,7 @@ snip.ly
 snip.ng
 snipi.io
 snipify.net
+snipio.co
 snipitx.com
 sniplify.me
 sniplink.co
@@ -18226,6 +18232,7 @@ squadgen.com
 squarejawmedia.com
 squarespace.com
 squareup.com
+squeez.org
 squeezelinks.com
 squid.us
 squidblacklist.org
@@ -19751,6 +19758,7 @@ topics.spot.im
 topkale.me
 toplistt.com
 topratedmilfs.com
+topsubcvelens.life
 topt.al
 toptenreviews.com
 topurl.cc
@@ -20014,7 +20022,6 @@ trk.cp20.com
 trk.ecomm.lenovo.com
 trk.effiflw.com
 trk.esn.com
-trk.flexitrck.com
 trk.genieshopping.com
 trk.innodsk.com
 trk.klclick.com

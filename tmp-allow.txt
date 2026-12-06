@@ -739,6 +739,7 @@
 @@||aff44.com^
 @@||affectit.cloud^
 @@||affiliate.api.rakuten.com.tw^
+@@||affiliate.logitravel.com^
 @@||affiliate44.com^
 @@||affiliatefuture.com^
 @@||affilired.com^
@@ -3317,6 +3318,7 @@
 @@||facepic.qidian.com^
 @@||fal.cn^
 @@||fam.ag^
+@@||famousurl.com^
 @@||famu.cc^
 @@||fandan.co^
 @@||fandom.link^
@@ -3495,6 +3497,7 @@
 @@||forr.com^
 @@||forsakenx.live^
 @@||fortheinfo.net^
+@@||fortunium.xyz^
 @@||fossibot.pro^
 @@||found.ee^
 @@||fourhoi.com^
@@ -8022,6 +8025,7 @@
 @@||rallytxt.com^
 @@||rantenah.com^
 @@||ranvz.co^
+@@||rapidsend.cfd^
 @@||rapurl.com^
 @@||ratemyqr.com^
 @@||ratm5k9ab.cc.rs6.net^
@@ -8775,6 +8779,7 @@
 @@||short-link.me^
 @@||short-link.net^
 @@||short-ly.co^
+@@||short-me.me^
 @@||short-url.co^
 @@||short-url.link^
 @@||short-url.org^
@@ -9367,6 +9372,7 @@
 @@||snip.ng^
 @@||snipi.io^
 @@||snipify.net^
+@@||snipio.co^
 @@||snipitx.com^
 @@||sniplify.me^
 @@||sniplink.co^
@@ -9484,6 +9490,7 @@
 @@||squadgen.com^
 @@||squarejawmedia.com^
 @@||squareup.com^
+@@||squeez.org^
 @@||squeezelinks.com^
 @@||squid.us^
 @@||sqzr.cz^
@@ -10320,6 +10327,7 @@
 @@||topfiften.com^
 @@||topkale.me^
 @@||toplistt.com^
+@@||topsubcvelens.life^
 @@||topt.al^
 @@||topurl.cc^
 @@||tori.top^
@@ -10508,7 +10516,6 @@
 @@||trk.ecomm.lenovo.com^
 @@||trk.effiflw.com^
 @@||trk.esn.com^
-@@||trk.flexitrck.com^
 @@||trk.genieshopping.com^
 @@||trk.innodsk.com^
 @@||trk.mg.aadvantageeshopping.com^

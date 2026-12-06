@@ -1182,6 +1182,7 @@
 @@||affiliate-program.amazon.com^
 @@||affiliate.api.rakuten.com.tw^
 @@||affiliate.hitbtc.com^
+@@||affiliate.logitravel.com^
 @@||affiliate.twitch.tv^
 @@||affiliate44.com^
 @@||affiliatefuture.com^
@@ -7174,6 +7175,7 @@
 @@||fal.cn^
 @@||fam.ag^
 @@||familydollar.com^
+@@||famousurl.com^
 @@||famu.cc^
 @@||fan.twitch.tv^
 @@||fanat.ua^
@@ -7548,6 +7550,7 @@
 @@||fortheinfo.net^
 @@||fortune-mag.line.me^
 @@||fortune.com^
+@@||fortunium.xyz^
 @@||forum.avast.com^
 @@||forum.bit.ly^
 @@||forum.dirtywarez.com^
@@ -15865,6 +15868,7 @@
 @@||rantenah.com^
 @@||ranvz.co^
 @@||rapidgator.net^
+@@||rapidsend.cfd^
 @@||rapidshare.com^
 @@||rapidvid.to^
 @@||rapidvideo.com^
@@ -17279,6 +17283,7 @@
 @@||short-link.me^
 @@||short-link.net^
 @@||short-ly.co^
+@@||short-me.me^
 @@||short-url.co^
 @@||short-url.link^
 @@||short-url.org^
@@ -17988,6 +17993,7 @@
 @@||snip.ng^
 @@||snipi.io^
 @@||snipify.net^
+@@||snipio.co^
 @@||snipitx.com^
 @@||sniplify.me^
 @@||sniplink.co^
@@ -18232,6 +18238,7 @@
 @@||squarejawmedia.com^
 @@||squarespace.com^
 @@||squareup.com^
+@@||squeez.org^
 @@||squeezelinks.com^
 @@||squid.us^
 @@||squidblacklist.org^
@@ -19757,6 +19764,7 @@
 @@||topkale.me^
 @@||toplistt.com^
 @@||topratedmilfs.com^
+@@||topsubcvelens.life^
 @@||topt.al^
 @@||toptenreviews.com^
 @@||topurl.cc^
@@ -20020,7 +20028,6 @@
 @@||trk.ecomm.lenovo.com^
 @@||trk.effiflw.com^
 @@||trk.esn.com^
-@@||trk.flexitrck.com^
 @@||trk.genieshopping.com^
 @@||trk.innodsk.com^
 @@||trk.klclick.com^
