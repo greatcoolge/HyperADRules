@@ -118,7 +118,6 @@
 123.ge
 123415.xyz
 123greetings.com
-123l.pro
 123link.co
 123lnk.xyz
 123movies.to
@@ -269,7 +268,6 @@
 22pixx.xyz
 23.fyi
 233.be
-23conmuc.live
 24ml.de
 24sevensocial.com
 260web.com
@@ -281,7 +279,6 @@
 2b1s.zacharyhurdle.com
 2big.at
 2ch.net
-2cm.es
 2doc.net
 2fear.com
 2giga.link
@@ -402,7 +399,6 @@
 3name.com
 3p.ampproject.net
 3q3.de
-3qzr.com
 3ra.be
 3t.org
 3tj.cc
@@ -512,7 +508,6 @@
 711.is
 71a.xyz
 73.nu
-733s.com
 74i.de
 76.org
 777online.life
@@ -528,7 +523,6 @@
 7i.se
 7kbet.click
 7kts.com
-7li.in
 7link.info
 7link.pro
 7links.co
@@ -565,14 +559,12 @@
 93.link
 98.to
 985.so
-98pro.cc
 999.sh
 99forward.com
 99fw.in
 99links.in
 9Anime.to
 9fx.org
-9g9.org
 9gag.com
 9h.dk
 9k.gg
@@ -991,7 +983,6 @@ adedownload.adobe.com
 adesp.link
 adesta.cc
 adf.ly
-adfa.st
 adfinis-sygroup.ch
 adfly.cc
 adfoc.us
@@ -1078,6 +1069,7 @@ adservice.google.co.il
 adservice.google.co.in
 adservice.google.co.jp
 adservice.google.co.kr
+adservice.google.co.th
 adservice.google.co.uk
 adservice.google.co.za
 adservice.google.com
@@ -1098,6 +1090,7 @@ adservice.google.cz
 adservice.google.de
 adservice.google.dk
 adservice.google.es
+adservice.google.fi
 adservice.google.fr
 adservice.google.gr
 adservice.google.hr
@@ -1109,6 +1102,7 @@ adservice.google.nl
 adservice.google.no
 adservice.google.pl
 adservice.google.ro
+adservice.google.rs
 adservice.google.ru
 adservice.google.se
 adservice.google.sk
@@ -1126,7 +1120,6 @@ adsplustracker.com
 adsv.svc.litv.tv
 adtival.network
 adtr.ee
-aduke.bio
 adult.com
 adurly.cc
 adv.ccb.com
@@ -1233,6 +1226,7 @@ aizhigu.com.cn
 ajax.aspnetcdn.com
 ajax.cloudflare.com
 ajax.googleapis.com
+aje.biz.id
 aje.io
 ajher.com
 ajn.me
@@ -1273,7 +1267,6 @@ akslot.io
 aktfclick.com
 akun.gg
 akunfix.com
-akunjpvip.xyz
 akunklik.com
 akunnp.com
 akunss.com
@@ -1986,7 +1979,6 @@ amp.usatoday.com
 ampafy.com
 amped.co.uk
 ampedlink.com
-amphoralaundry.com
 ampifire.digital
 ampifire.media
 amplitude.com
@@ -1995,6 +1987,7 @@ ampr.gs
 amrep.org
 amritlink.xyz
 amtb.de
+amway-cdn.exponea.com
 amz.icu
 amz.run
 amz.tf
@@ -2003,7 +1996,6 @@ amzn.com
 amzn.id
 amzn.pw
 amzn.to
-an.fo
 an.to
 ana.fr
 ana.ms
@@ -2059,7 +2051,6 @@ animefreak.tv
 animeheaven.eu
 animerep.com
 animeseason.com
-anmeld.biz
 annabelparr.com
 annah.ar
 annas-archive.org
@@ -2546,12 +2537,13 @@ app.winred.com
 app.xiaomi.com
 app.zhuanzhuan.com
 app1a.gateway.portal.outreach.io
-app1a.outreach.io
 app1c.outreach.io
-app1f.outreach.io
+app1e.gateway.portal.outreach.io
+app1f.gateway.portal.outreach.io
 app2.salesmanago.pl
 app2a.gateway.portal.outreach.io
 app2a.outreach.io
+app2c.gateway.portal.outreach.io
 app2c.outreach.io
 app3.salesmanago.pl
 app4.moovitapp.com
@@ -2631,7 +2623,6 @@ apresolve.spotify.com
 apsense.cc
 apt.izzysoft.de
 apt.sonarr.tv
-aptg.tw
 apticirl.com
 aptsbyusu.com
 apurl.in
@@ -2659,6 +2650,7 @@ arclight.live
 arcor.de
 arcticapi.com
 arcus-uswest.amazon.com
+ardance.org
 ardchk.me
 ardownload.adobe.com
 area51.stackexchange.com
@@ -2787,7 +2779,6 @@ assetscdn1.paytm.com
 assinar.io
 assistant.pandora.xiaomi.com
 assistant.search.xiaomi.net
-asso.in
 assoc-amazon.ca
 assoc-amazon.co.uk
 assoc-amazon.de
@@ -3030,7 +3021,6 @@ b00.fr
 b0t.at
 b1.fr
 b1url.com
-b22.in
 b23.ru
 b23.tv
 b2g.tech
@@ -3093,7 +3083,6 @@ banners.funimation.com
 banners.livepartners.com
 banners.spiceworks.com
 baoyung.com
-bapi-01.moengage.com
 bapi-02.moengage.com
 bapi-04.moengage.com
 bapi.flipboard.com
@@ -3175,8 +3164,6 @@ bebe.com
 bec.ltd
 becsn.net
 bedbathandbeyond.com
-bee-kz.life
-bee1s.com
 bee4.biz
 beeb.us
 beehiiv.com
@@ -3247,7 +3234,6 @@ betterlinks.io
 bettrechies.com
 beurl.app
 bez.link
-bezlink.com
 bezt.bio
 bfast.com
 bfeeu.org
@@ -3284,7 +3270,6 @@ bibl.es
 bicdvv.com
 bidminer.com
 bidobido.xyz
-bidsforkids.org
 bie.to
 big.at
 big.bilibili.com
@@ -3351,7 +3336,6 @@ bio.rocketapps.pro
 bio.zoluu.co
 bio2b.com.br
 bioandlink.com
-biobee.io
 biocardpro.com
 bioclick.net
 biofy.ai
@@ -3437,14 +3421,12 @@ bitly.kr
 bitly.mobi
 bitly.net
 bitly.pk
-bitly.pw
 bitly.to
 bitly.weballtools.com
 bitly.ws
 bitlyli.com
 bitlylinks.com
 bitlyshort.com
-bitlyvi.com
 bitlz.cc
 bitpay.com
 bitq.link
@@ -3764,7 +3746,6 @@ breitbart.com
 brendan.fyi
 breu.cpnl.cat
 brev.ws
-breve.bio
 brevelink.com
 brevi.space
 brevix-url-shortener.vercel.app
@@ -3880,8 +3861,6 @@ bunnings.com.au
 buoydeparturediscontent.com
 burl.me
 burner.bonanza.com
-burnurl.com
-busan.pro
 buscape.com.br
 business.apple.com
 business.hide.me
@@ -3994,6 +3973,7 @@ c11.kr
 c2-ap.piano.io
 c2-au.piano.io
 c2-eu.piano.io
+c2-sandbox.piano.io
 c2.piano.io
 c212.net
 c24.cn
@@ -4113,7 +4093,6 @@ careers.eu.samsung.com
 careers.lg.com
 careers.snap.com
 careers.us.samsung.com
-caridomainku.org
 carmoov.fr
 caro.sl
 carrier.huawei.com
@@ -4728,7 +4707,6 @@ cl.ly
 cl.s10.exct.net
 cl.s11.exct.net
 cl.s12.exct.net
-cl.s13.exct.net
 cl.s50.exct.net
 cl.s51.exct.net
 cl.s6.exct.net
@@ -4754,7 +4732,6 @@ clearbit.com
 clearload.bid
 clearstream.io
 cleverlink.pro
-cleverurls.com
 cli.fm
 cli.gs
 cli.im
@@ -4789,6 +4766,7 @@ click.e.usa.experian.com
 click.em.blizzard.com
 click.em.samsclub.com
 click.email.jcpenney.com
+click.email.microsoftemail.com
 click.emcom.bankofamerica.com
 click.esky.com
 click.fidelityinvestments.com
@@ -4825,6 +4803,7 @@ click.trackier.io
 click.trackingadz.com
 click.txn-email.playstation.com
 click.virt.s2525.exacttarget.com
+click.world.taobao.com
 click.yhd.com
 click.zoom.us
 click360.gr
@@ -5510,7 +5489,6 @@ cube.meituan.com
 cube.meituan.net
 cubestat.com
 cuer.io
-cukbaray.com
 cultm.ac
 culy.top
 cup.org
@@ -5579,7 +5557,6 @@ cuts.kr
 cutt.al
 cutt.cx
 cutt.ee
-cutt.eu
 cutt.lol
 cutt.ly
 cutt.pk
@@ -5592,7 +5569,6 @@ cuttify.io
 cuttly.io
 cuttly.pro
 cutts.in
-cutturl.xyz
 cuturl.com
 cuturl.net
 cutwin.com
@@ -5676,7 +5652,6 @@ d2c8v52ll5s99u.cloudfront.net
 d2cmedia.ca
 d2eak.link
 d2gatte9o95jao.cloudfront.net
-d2ks.one
 d2na2p72vtqyok.cloudfront.net
 d2r1yp2w7bby2u.cloudfront.net
 d2wy8f7a9ursnm.cloudfront.net
@@ -5699,7 +5674,6 @@ dafa07.net
 daffodilvarsity.edu.bd
 daftar.mx
 daftar.to
-daftarhoki.live
 daftsex.com
 dai.ly
 dailycaller.com
@@ -5730,7 +5704,6 @@ dashboard.stripe.com
 dashbox.sndcdn.com
 dashbox.soundcloud.com
 dashi.163.com
-dat.bio
 data-linkup.com
 data.bilibili.com
 data.customermail.colruyt.be
@@ -5991,6 +5964,7 @@ dftp.flowplayer.com
 dg.k.jd.com
 dgit.com
 dgkad.com
+dgl-cdn.exponea.com
 dglnk.me
 dgms.es
 dgo.to
@@ -6109,7 +6083,6 @@ dl-developer.sonymobile.com
 dl-development.discordapp.net
 dl-dispatch.discordapp.net
 dl-media.viber.com
-dl-protect.info
 dl-protect.link
 dl-ptb.discordapp.net
 dl-rms.com
@@ -6171,7 +6144,6 @@ dms.ospserver.net
 dmvrenew.com
 dn.ospserver.net
 dn.se
-dn303.online
 dna360.tw
 dnaindia.com
 dndii.com
@@ -6398,7 +6370,6 @@ dti.io
 dtl.la
 dts.podtrac.com
 dtsx.io
-du-link.in
 du.163.com
 du1gtm004.adobe.com
 duakale.me
@@ -6418,7 +6389,6 @@ dui88.com
 duiba.com.cn
 duitwow.site
 dukehealthwiki.com
-dulink.in
 dun.163.com
 dun.cx
 dunia.li
@@ -6431,12 +6401,12 @@ dvb.pandora.xiaomi.com
 dvd.netflix.com
 dvlr.it
 dvo.tips
+dvr-cdn.exponea.com
 dvrv.ai
 dvta.net
 dw.com.com
 dw.techrepublic.com
 dw.uptodown.com
-dwarfurl.com
 dwdl.link
 dweb.flowplayer.com
 dwgyu36up6iuz.cloudfront.net
@@ -6534,7 +6504,6 @@ easy2links.com
 easyanticheat.net
 easybio.info
 easybytez.com
-easycut.io
 easylinkref.com
 easylinks.vercel.app
 easylist-downloads.adblockplus.org
@@ -6659,11 +6628,9 @@ eeurl.com
 efe.snssdk.com
 eff.org
 efie.co
-eflick.me
 efraising.org
 efs.link
 efshop.tw
-efw4.one
 eg-sale.com
 eg.gd
 egrgo.com
@@ -6719,6 +6686,7 @@ elokapina.link
 eloqua.com
 elpais.com
 elrsx.com
+els-cdn.exponea.com
 elsevier.com
 elu.gr
 elurl.com
@@ -6733,7 +6701,6 @@ emagazine.rakuten.co.jp
 email-assets.getpocket.com
 email-assets.soundcloud.com
 email-connect.spot.im
-email-link.adtidy.info
 email-link.adtidy.net
 email-link.adtidy.org
 email-tracking.infobip.com
@@ -6830,7 +6797,6 @@ enlac.ee
 enlaces.entrelasgestiones.com
 enlacify.com
 enpass.io
-enraptureminims.com
 enshom.link
 enter.bestbody.com.au
 enter.dcinside.com
@@ -7268,7 +7234,6 @@ feelinsonice.appspot.l.google.com
 feelinsonice.l.google.com
 feentry.zhuanzhuan.com
 feji.io
-fenomen.live
 feodotracker.abuse.ch
 ferrari-cdn.thron.com
 feskaq.com
@@ -7379,7 +7344,6 @@ findschools.ca
 finy.me
 fiplabcdn.com
 fir.im
-fire.to
 firebase-settings.crashlytics.com
 firebaseio.com
 firefone.com
@@ -7388,6 +7352,8 @@ firstpost.com
 firstspot.com
 firsturl.de
 firsturl.net
+fis-iittala-cdn.exponea.com
+fis-royalcopenhagen-cdn.exponea.com
 fitgirl-repacks.site
 fitnur.com
 fitz.ms
@@ -7409,12 +7375,10 @@ flashwombat.com
 flashx.tv
 flashylink.com
 flaticon.com
-flattools.com
 flbox.com
 flea.flipboard.com
 flemail.flipboard.com
 flexjetcareers.com
-flextrig.com
 flic.kr
 flickerlink.com
 flickier.net
@@ -7452,7 +7416,6 @@ fls-eu.amazon.com
 fls-eu.amazon.de
 fls-na.amazon.com
 fltr.ai
-fltx.io
 flu.yt
 flubber.pro
 fluffy-blocklist.skcat.tk
@@ -7473,7 +7436,6 @@ fncstatic.com
 fndry.ch
 fneezet.com
 fnk.es
-fnleasing.com
 fnord.eu
 fnote.it
 focus.de
@@ -7800,7 +7762,6 @@ gacor123.red
 gacor22.me
 gacor66.me
 gacor99-vip.xyz
-gacora.biz
 gacorbos.me
 gacortangandewa.com
 gacortexas.co
@@ -7900,7 +7861,6 @@ gear.xbox.com
 gearbest.com
 gearsofwar.xbox.com
 gedft.com
-geefi.net
 gef.me
 geg.li
 gejje.in
@@ -8166,7 +8126,6 @@ gnu.org
 go-admin.functorz.com
 go-admin.momen.app
 go-link.ru
-go-links.net
 go-to.us
 go-updater.brave.com
 go.9nl.com
@@ -8372,7 +8331,6 @@ goo.ne.jp
 goo.re
 goo.su
 goo.vc
-goo2url.com
 goodmoejo.art
 goodolddownloads.com
 goodpics.net
@@ -8836,7 +8794,6 @@ hackernoon.com
 hackerone.com
 hackthissite.org
 hadshq.com
-hadsucma.com
 hala.li
 halifax.maelstrom.gameservices.xboxlive.com
 halloit.eu
@@ -9266,7 +9223,6 @@ huoying666.com
 hurirk.net
 hurl.com
 hurl.it
-hurl.me
 hurl.ws
 husband92.com
 hutmat.in
@@ -9746,6 +9702,8 @@ imh.s2.qa1.exacttarget.com
 imlcc.link
 imo.cx
 imop.com
+imp.i104546.net
+imp.i201009.net
 imp.i254217.net
 imp.i305175.net
 imp.i310051.net
@@ -9804,7 +9762,6 @@ ind.pn
 indahnyaberbagi.lol
 indahnyaberbagi.shop
 indd.adobe.com
-inddrive.com
 indeed.com
 indeedhi.re
 independent.co.uk
@@ -9844,7 +9801,6 @@ ing-diba.de
 ing.com.au
 ing.fm
 ingame-news.ubi.com
-ingatdomainku.org
 ingest.twitch.tv
 ingnm.eu
 ingress.com
@@ -10022,7 +9978,6 @@ ipm-provider.ff.avast.com
 ipm.mo
 ipmcloud.kaspersky.com
 ipopimg.sina.com.tw
-ipoy.me
 ipr-external.huawei.com
 ipredator.se
 iprl.com
@@ -10071,7 +10026,6 @@ ishort.in
 ishortie.com
 ishortn.ink
 ishorturl.com
-ishorturl.net
 isinstance.com
 islam.qa
 islamweb.net
@@ -10237,11 +10191,9 @@ jenkins.playstation.com
 jenkins.xda-developers.com
 jenniferronzo.com
 jepebanget.xyz
-jeso.life
 jetzt.bekservice.co.uk
 jetzt.work
 jevilink.com
-jewhate.info
 jeya.li
 jf.360.cn
 jf365.boc.cn
@@ -10258,7 +10210,6 @@ jiathis.com
 jiazhang.gm.163.com
 jiazhang.qq.com
 jieee.sbs
-jif.li
 jihulab.com
 jijr.com
 jikipedia.com
@@ -10324,7 +10275,6 @@ joint.reg2t.sandai.net
 joinzee.com
 jomblo.org
 jonty.link
-joo.gl
 joomconnect.com
 joomla.org
 jos.bio
@@ -10419,7 +10369,6 @@ jurl.io
 just.as
 just2earn.com
 justcut.io
-justshortit.com
 jv.mp
 jvfnz.biz
 jvod.300hu.com
@@ -10506,7 +10455,6 @@ kelkoogroup.net
 kem.lu
 kemono.party
 kepler.jd.com
-kerang.life
 keraskale.me
 ketli.net
 key.us
@@ -10594,7 +10542,6 @@ kkon.ir
 kkstre.am
 kku.digital
 kku.world
-kl.am
 kl.ik.my
 kla.me
 klas.ws
@@ -10665,10 +10612,8 @@ koofr.eu
 kootah.me
 kopimi.com
 kopo.live
-korek.bio
 kornferry.live
 kort.ca
-korta.nu
 korta.st
 kortlink.dk
 koszykrd.wp.pl
@@ -10691,7 +10636,6 @@ krazylinks.com
 krdic.naver.com
 krdit.be
 krete.info
-kristal777.us
 kro.kr
 kroger.com
 krohne.link
@@ -10767,7 +10711,6 @@ kxcdn.com
 kyaa.info
 kyb101.link
 kyk.it
-kyshort.xyz
 l-i-nk.me
 l-ink.me
 l-k.be
@@ -10804,7 +10747,6 @@ l138.co
 l1k.ir
 l1nk.fr
 l1nk.me
-l1nx.ai
 l1tw.com
 l2.mastercoria.com
 l24.im
@@ -10813,7 +10755,6 @@ l2g.hu
 l2l.it
 l2l.li
 l2l.one.cutestat.com
-l2o.ir
 l338.co
 l36-danmu.hi.163.com
 l36.gdl.netease.com
@@ -10825,7 +10766,6 @@ l9.fr
 l9bjkkhaycw6f8f4.soundcloud.com
 l9k.net
 l9po.shop
-la.bio
 la.wikipedia.com
 lab.vcc-ie.huawei.com
 laban.vn
@@ -11088,7 +11028,6 @@ like.daum.net
 likelink.cz
 likes.fans
 likifi.com
-lil.ee
 lil.so
 lilbt.com
 lillink.net
@@ -11129,7 +11068,6 @@ link-cut.com
 link-ease.in
 link-fe.nz
 link-lyt-url-shortner.vercel.app
-link-me.vip
 link-trim.com
 link-trim.in
 link-z.net
@@ -11240,7 +11178,6 @@ linkable.to
 linkaff.com
 linkai.in
 linkaku.homes
-linkaku.pro
 linkallstar.com
 linkaloo.it
 linkalp.com
@@ -11256,7 +11193,6 @@ linkbee.me
 linkbio.ch
 linkbio.co
 linkbio.it.com
-linkbio.space
 linkbiscuit.co
 linkbite.io
 linkbitty.com
@@ -11400,11 +11336,9 @@ linkoli.com
 linkoo.ru
 linkoon.com
 linkopener.co
-linkopeners.com
 linkoqr.com
 linkotomy.com
 linkp.ir
-linkpad.pro
 linkpage.it
 linkpara.bio
 linkpatel.com
@@ -11648,7 +11582,6 @@ livemybio.com
 livepassdl.conviva.com
 livephoto.us.sinaimg.cn
 livere.com
-livesport88.life
 livesstream.work.gd
 livestream.com
 livetile.hulu.com
@@ -11686,7 +11619,6 @@ lmlicenses.wip4.adobe.com
 lmt.co
 lmt.sh
 lmy.de
-ln-s.net
 ln-s.ru
 ln.run
 ln24.ir
@@ -11711,7 +11643,6 @@ lnk.tu-bs.de
 lnk.vn
 lnk2.im
 lnk2.ro
-lnkbits.com
 lnkd.in
 lnkdin.link
 lnkit.de
@@ -11876,7 +11807,6 @@ lph.la
 lplink.ru
 lprk.co
 lr3.link
-lr53r.com
 lrl.kr
 lrl.li
 lru.jp
@@ -11955,7 +11885,6 @@ lynk.ec
 lynk.la
 lynkat.net
 lynkflow.me
-lynkme.bio
 lynko.in
 lynks.in
 lynkz.in
@@ -11966,25 +11895,50 @@ lyzo.io
 lz.com
 lzd.co
 lzd.page
+m-4wovq.custobar.com
+m-55aim.custobar.com
+m-5fwyg.custobar.com
+m-5gene.custobar.com
+m-6pyms.custobar.com
+m-7uz3v.custobar.com
 m-a-tb.sndcdn.com
+m-ax.custobar.com
 m-b2o72.custobar.com
+m-bcta6.custobar.com
+m-bzp7z.custobar.com
+m-c5a3m.custobar.com
+m-fi32s.custobar.com
+m-gs5w6.custobar.com
 m-gzmk5.custobar.com
+m-hbr.custobar.com
 m-hju7x.custobar.com
 m-i.li
 m-ini.me
+m-jzt.custobar.com
 m-k.ca
 m-kpz.custobar.com
+m-l2cgv.custobar.com
+m-lka.custobar.com
+m-mjr.custobar.com
+m-mmasd.custobar.com
 m-nxt.custobar.com
+m-oszhr.custobar.com
+m-pwvgh.custobar.com
 m-rx.bz
 m-s6iau.custobar.com
 m-sdcm5.custobar.com
 m-sgd5h.custobar.com
+m-she3s.custobar.com
 m-so.custobar.com
 m-stz.custobar.com
+m-swjb2.custobar.com
+m-swt.custobar.com
 m-szy.custobar.com
 m-tfe.custobar.com
-m-tmsif.custobar.com
+m-tp3tv.custobar.com
 m-vek.custobar.com
+m-vq63s.custobar.com
+m-zwhsc.custobar.com
 m.104.com.tw
 m.1234567.com.cn
 m.123movies.to
@@ -12263,7 +12217,6 @@ mac.pcbeta.com
 mac.search.naver.com
 mac.xunlei.com
 macanplay.click
-macau123.link
 maccms.com
 machess.org
 mackeeper.com
@@ -12278,7 +12231,6 @@ madison.techcrunch.com
 maejo.link
 maga.lu
 magatxt.us
-magaus.xyz
 magazine.rakuten.co.jp
 magazines.flipboard.com
 magic.cloud.vimeo.com
@@ -12459,7 +12411,6 @@ maxlink.ly
 maxmind.com
 maxthon.com
 maxurl.app
-maxurlz.com
 maxvan.co
 maxvancollenburg.com
 maxwin.top
@@ -12765,7 +12716,6 @@ minergate.com
 mineshaft1.cryptopia.co.nz
 mineurl.top
 minexmr.com
-minfier.com
 minggu.cfd
 mingle.kijiji.ca
 mini-qr.vercel.app
@@ -12863,55 +12813,116 @@ mkt.me
 mkt.to
 mkt7185.com
 mktcloud.c.huawei.com
+mkto-ab010150.com
+mkto-ab010164.com
+mkto-ab020242.com
 mkto-ab030075.com
+mkto-ab040081.com
+mkto-ab060134.com
+mkto-ab060144.com
+mkto-ab080055.com
 mkto-ab090179.com
 mkto-ab100192.com
+mkto-ab120041.com
+mkto-ab130037.com
 mkto-ab130147.com
+mkto-ab130188.com
 mkto-ab150073.com
+mkto-ab170094.com
 mkto-ab180024.com
+mkto-ab250051.com
+mkto-ab250115.com
 mkto-ab250167.com
 mkto-ab300154.com
+mkto-ab350122.com
+mkto-ab390033.com
 mkto-ab390037.com
+mkto-ab390108.com
 mkto-ab410098.com
-mkto-ab420198.com
+mkto-ab430076.com
 mkto-ab430186.com
 mkto-ab430187.com
-mkto-ab440026.com
+mkto-ab440036.com
+mkto-ab460165.com
+mkto-ab480200.com
+mkto-ab500098.com
+mkto-ab540143.com
+mkto-ab550041.com
 mkto-ab560068.com
+mkto-ab570052.com
 mkto-ab570128.com
 mkto-ab580004.com
+mkto-ab630033.com
+mkto-ab630042.com
 mkto-ab650172.com
+mkto-ab660168.com
+mkto-ab680085.com
+mkto-ab690132.com
 mkto-abj0022.com
 mkto-cs0007.com
 mkto-d0071.com
-mkto-lon020062.com
+mkto-h0163.com
 mkto-lon020336.com
 mkto-lon030249.com
+mkto-lon030291.com
 mkto-lon040102.com
+mkto-lon050143.com
 mkto-lon060131.com
 mkto-lon070075.com
+mkto-lon080059.com
 mkto-lon090040.com
 mkto-lon090058.com
+mkto-lon100167.com
 mkto-mlm10010008.com
 mkto-mlm10030005.com
+mkto-mlm10040018.com
 mkto-nld1010057.com
+mkto-nld1010079.com
+mkto-nld1010159.com
+mkto-nld1020025.com
 mkto-nld1020077.com
+mkto-nld1020084.com
+mkto-nld1020138.com
+mkto-nld1020182.com
 mkto-nld1020221.com
 mkto-nld1030007.com
+mkto-nld1050103.com
+mkto-sj010104.com
 mkto-sj010128.com
+mkto-sj010203.com
+mkto-sj020254.com
+mkto-sj040252.com
+mkto-sj050202.com
 mkto-sj070214.com
 mkto-sj080251.com
+mkto-sj090132.com
+mkto-sj110048.com
+mkto-sj130243.com
 mkto-sj140007.com
+mkto-sj160016.com
+mkto-sj160226.com
+mkto-sj170174.com
 mkto-sj180011.com
 mkto-sj190094.com
+mkto-sj200201.com
+mkto-sj210057.com
 mkto-sj210111.com
+mkto-sj210146.com
+mkto-sj210170.com
 mkto-sj220121.com
 mkto-sj240021.com
 mkto-sj270080.com
 mkto-sj290040.com
+mkto-sj290167.com
 mkto-sj310061.com
 mkto-sj330006.com
+mkto-sj360142.com
+mkto-sj380103.com
+mkto-sj400023.com
+mkto-sjg0030.com
 mkto-sji0183.com
+mkto-sjo0288.com
+mkto-sn020063.com
 mkto-test.com
 mkto-trk.cisco.com
 mktoweb.com
@@ -12948,7 +12959,6 @@ mms.huffingtonpost.com
 mms.pinduoduo.com
 mmstat.com
 mmtro.com
-mnbef.com
 mnet.samsung.com
 mney.co
 mng.bz
@@ -13028,8 +13038,6 @@ momo.dm
 mon.isnssdk.com
 mondoagram.com
 moneysavingexpert.com
-monghaibon.live
-monghainam.life
 monitor.fraudblocker.com
 monitor.lunio.ai
 monitor.returnpath.net
@@ -13111,7 +13119,6 @@ mr.da.netease.com
 mrfye.org
 mrjj.uk
 mrlink.in
-mrsaeed.com
 mrte.ch
 mrthumb.nabstudio.com
 mrturl.com
@@ -13269,7 +13276,6 @@ my.vudu.com
 my1.ca
 my3777.app
 myaccount.nytimes.com
-myanlink.com
 myaz.tech
 mybanktracker.com
 mybbc.files.bbci.co.uk
@@ -13307,7 +13313,6 @@ mylink.ai.in
 mylinkbio.com
 mylinkbr.com
 mylinkd.in
-mylinknow.us
 mylinks.net.br
 mylinks.top
 mylinks.tr
@@ -13420,7 +13425,6 @@ na5.nl
 na53.content.force.com
 naa.gg
 nac.naver.com
-nagakuat.com
 nahnoji.cz
 naifei.shop
 naik-terus.com
@@ -13433,7 +13437,6 @@ namebright.com
 namecheap.com
 namecoin.info
 namejet.com
-nanatech.live
 nanopi.org
 nanopool.org
 nanorep.com
@@ -13630,7 +13633,6 @@ nghub.net
 nghymg.com
 nginx.org
 ngrid.com
-ngshortx.com
 nguyenphucgialinh.com
 ngw-static.franklyinc.com
 nhabio.link
@@ -13729,7 +13731,6 @@ nog.im
 nokia.ly
 nolp.dhl.de
 nom77.one
-noni.bio
 nonstoppartner.net
 noodlemagazine.com
 noorly.nl
@@ -14135,7 +14136,6 @@ onelogin.com
 onenetworkdirect.net
 oneocsp.microsoft.com
 onepixel.link
-onepl.us
 oneplus.com
 oneshort.link
 onesignal.com
@@ -14161,6 +14161,7 @@ onlybiolinks.com
 onmeto.net
 onmpeg.com
 onn.to
+onne.link
 onon.in
 onrpg.com
 onschool.io
@@ -14222,7 +14223,6 @@ opf.sh
 opinion.latimes.com
 opinionlab.com
 opkale.me
-opli.xyz
 oplink.club
 opn.my
 oppo.com
@@ -14334,7 +14334,6 @@ ouvaton.link
 ov9.cn
 ovc2-ustokyyneikyfasnm.stackpathdns.com
 over.com
-over.st
 overloaded.crunchyroll.com
 overstock.com
 overture.com
@@ -14363,7 +14362,6 @@ oyo.net
 oyz.io
 ozb.me
 ozone.10jqka.com.cn
-ozz.kr
 p*.qhimg.com
 p-it.co.uk
 p-l.play.aiseet.atianqi.com
@@ -14609,7 +14607,6 @@ pcof.fi
 pcsgt.com
 pcsuite.mi.com
 pcwelt.de
-pd.am
 pdc.micloud.xiaomi.net
 pdds.ucweb.com
 pdf-archive.com
@@ -14985,10 +14982,8 @@ pop.system76.com
 popden.link
 popfeed.co
 popm.ch
-poprl.com
 pops.bio
 por.nz
-pork.li
 porkbun.com
 pornhub.com
 pornhubpremium.com
@@ -15014,7 +15009,6 @@ post.net.playstation.net
 post.spmailtechno.com
 posta.co.tz
 postaffiliatepro.com
-posted.at
 postimage.org
 postimg.cc
 postimg.org
@@ -15503,6 +15497,7 @@ qrab.eu
 qraus.com
 qrb.us
 qrbee.net
+qrbiolink.com
 qrcaard.com
 qrcc.io
 qrcc.me
@@ -15578,7 +15573,6 @@ quantummetric.com
 quanturl.xyz
 quark.sm.cn
 quee.link
-queen-kelly.life
 queer.li
 query.prod.cms.rt.microsoft.com
 query.yahoo.com
@@ -15609,7 +15603,6 @@ qxp.sk
 qy.163.com
 qze.it
 qzonestyle.gtimg.cn
-qzr2.com
 qzs.qq.com
 qzxva.com
 r-7.co
@@ -15793,7 +15786,6 @@ reading.snssdk.com
 readserie.com
 readthis.ca
 readthis.to
-readystart.com.au
 real-debrid.com
 real.com
 realestate.nj.com
@@ -16131,7 +16123,6 @@ roids.top
 roketlink.bio
 roku.com
 rol.st
-rolink.bio
 rollingstone.com
 rollwithpaul.com
 romw.co
@@ -16161,6 +16152,7 @@ rptl.io
 rptrcks.walmart.com
 rpxl.me
 rq.fyi
+rqkmqleab.cc.rs6.net
 rr.be
 rroll.to
 rs.playstation.com
@@ -16179,7 +16171,6 @@ rsshort.com
 rst.ch
 rstr.me
 rt.com
-rt.se
 rt.vuukle.com
 rtam-collector.appspot.com
 rtc.la
@@ -16187,6 +16178,7 @@ rte.ch
 rtfo.site
 rtk.tools
 rtmp.cloud.vimeo.com
+rtr.sh
 rtrk.ca
 rtrk.co.nz
 rtrk.co.uk
@@ -16247,6 +16239,7 @@ rwx.es
 rwz.fr
 rx.link
 rxe.lol
+rxnpit6ab.cc.rs6.net
 ryanmaher.co
 ryml.me
 ryp.im
@@ -16556,6 +16549,7 @@ sayfn.com
 sayhi.bio
 saythanks.io
 sazi.to
+sazka-cdn.exponea.com
 sb.adtidy.org
 sb.hitbtc.com
 sb.ltn.fi
@@ -16584,6 +16578,7 @@ sc-apps.sonymobile.com
 sc.l.soundcloud.com
 sc.mp
 sc.org
+sc.ts460.com
 sc02.alicdn.com
 sc115.com
 sc1o.com
@@ -16848,13 +16843,11 @@ self-repair.mozilla.org
 self.events.data.microsoft.com
 selfhostedsecurity.com
 selfurl.xyz
-selink.top
 sell.smartstore.naver.com
 sell.storefarm.naver.com
 selnd.com
 semrush.com
 semua2ada.com
-senarai.me
 senate.gov
 senc.in
 sendgrid-secure.bluecore.com
@@ -16980,7 +16973,6 @@ sh-ort.app
 sh.classera.com
 sh.oo.gd
 sh.sg
-sh.st
 sh.studio
 sh7.ch
 shacknews.com
@@ -17032,7 +17024,6 @@ shenfenzheng.bmcx.com
 shenghuo.xiaomi.com
 shentharindu.com
 shero.link
-sheve.me
 shft.hk
 shifen.com
 shikshansagar.org
@@ -17104,7 +17095,6 @@ short-link.co
 short-link.me
 short-link.net
 short-ly.co
-short-me.me
 short-url.co
 short-url.link
 short-url.org
@@ -17161,7 +17151,6 @@ shortcut-url.vercel.app
 shortcut.ac
 shortduck.com
 shorte.ink
-shorte.pro
 shorte.st
 shortearner.in
 shorteasy.com
@@ -17203,7 +17192,6 @@ shortenme.co
 shortenme.io
 shortenme.me
 shortenmyurl.online
-shortenn.org
 shortenn.site
 shortenpay.com
 shortenpro.com
@@ -17328,7 +17316,6 @@ shortstat.com
 shortster.net
 shortsurl.site
 shortswitch.com
-shortsy.pro
 shortthis.app
 shortturl.co
 shorturl-frontend-lac.vercel.app
@@ -17351,14 +17338,12 @@ shorturl.ru
 shorturl.vtcode.vn
 shorturl.win
 shorturl.ws
-shorturl88.com
 shorturlapp.com
 shorturlbot.com
 shorturlhub.com
 shorturlmagic.link
 shorturls.co.uk
 shorturls.me
-shorturls.pro
 shorturlss.com
 shorturlx.com
 shortwave.pro
@@ -17402,11 +17387,9 @@ shrinkearn.com
 shrinkforearn.in
 shrinkforge.com
 shrinkify.com
-shrinkin.xyz
 shrinkl.com
 shrinklinx.com
 shrinkme.app
-shrinkme.cc
 shrinkme.click
 shrinkme.dev
 shrinkme.in
@@ -17415,7 +17398,6 @@ shrinkme.ink
 shrinkme.io
 shrinkme.link
 shrinkme.org
-shrinkme.pro
 shrinkme.site
 shrinkme.us
 shrinkme.vip
@@ -17438,7 +17420,6 @@ shrt.st
 shrt.vip
 shrtco.de
 shrten.com
-shrten.io
 shrten.us
 shrter.de
 shrtfly.com
@@ -17466,7 +17447,6 @@ shrunkdurl.com
 shrunken.com
 sht.moe
 sht.wf
-shtn.me
 shtnar.com
 shtu.be
 shuju.mi.com
@@ -17482,7 +17462,6 @@ shurt.pw
 shurturl.com
 shutr.bz
 shuvi.io
-shw.me
 shy.si
 shycmedi.com
 shylink.io
@@ -17619,7 +17598,6 @@ sks.snapchat.com
 sku.su
 skunk.im
 skx.vercel.app
-sky.si
 skyapi.live.net
 skyapi.policies.live.net
 skyclad.me
@@ -17648,7 +17626,6 @@ sld.one
 slecastle.com
 slice-url.vercel.app
 slice.partners
-slicethis.link
 slickdeals.net
 slides.diigo.com
 slidesha.re
@@ -17703,7 +17680,6 @@ smarinsights.study
 smart.link
 smartclkdms.com
 smarthome-drcn.dbankcdn.com
-smartli.me
 smartlinks.intuit.com
 smartlock.google.com
 smartlook.com
@@ -17804,7 +17780,6 @@ sndcdn.com
 sndn.link
 snetroam.mihome.xiaomi.net
 sng.agency
-sng.ng
 sni.ps
 sni.star.xhcdn.com.fpbns.net
 snip.im
@@ -17825,6 +17800,7 @@ snipp.dev
 snippets.cdn.mozilla.net
 snipr.com
 snipurl.com
+snipurl.me
 snipurl.net
 snipy.co
 snipzr.com
@@ -17917,7 +17893,6 @@ sosi.al
 soso.com
 sosy.al
 sosyal.one
-sotly.me
 sou.nu
 soumtrack.info
 soundcaptcha.naver.com
@@ -18208,6 +18183,7 @@ static-cache.k2s.cc
 static-cdn.jtvnw.net
 static-cdn77.xnxx-cdn.com
 static-dm.akamaized.net
+static-eu-ovh.cleverpush.com
 static-eu.cleverpush.com
 static-fonts.adobe.com
 static-hw.xnxx-cdn.com
@@ -18575,6 +18551,7 @@ suge.blog
 suggestion.baidu.com
 suggestqueries.google.com
 sugs.m.sm.cn
+suite0.emarsys.net
 suite1-cf.emarsys.net
 suite1.emarsys.net
 suite10.emarsys.net
@@ -18583,48 +18560,51 @@ suite12.emarsys.net
 suite14.emarsys.net
 suite15.emarsys.net
 suite16.emarsys.net
-suite17.emarsys.net
 suite20.emarsys.net
 suite22-cf.emarsys.net
 suite22.emarsys.net
 suite24.emarsys.net
 suite25.emarsys.net
 suite26.emarsys.net
-suite27.emarsys.net
 suite29.emarsys.net
+suite3-cf.emarsys.net
 suite3.emarsys.net
 suite30-cdnnet.emarsys.net
 suite30-cf.emarsys.net
-suite30.emarsys.net
 suite31-cf.emarsys.net
 suite33-cf.emarsys.net
 suite33.emarsys.net
 suite34.emarsys.net
+suite36-cdnnet.emarsys.net
+suite38-cf.emarsys.net
 suite38.emarsys.net
 suite40-cf.emarsys.net
 suite40.emarsys.net
 suite41.emarsys.net
 suite43.emarsys.net
 suite45-cf.emarsys.net
-suite45.emarsys.net
 suite46.emarsys.net
+suite48.emarsys.net
 suite5.emarsys.net
 suite50.emarsys.net
-suite51.emarsys.net
+suite52-cf.emarsys.net
 suite52.emarsys.net
 suite54-cf.emarsys.net
 suite54.emarsys.net
+suite55.emarsys.net
 suite56-cf.emarsys.net
 suite56.emarsys.net
-suite57-cf.emarsys.net
 suite57.emarsys.net
 suite58-cf.emarsys.net
 suite58.emarsys.net
 suite59.emarsys.net
+suite6-cf.emarsys.net
 suite6.emarsys.net
 suite60.emarsys.net
+suite63-cf.emarsys.net
 suite63.emarsys.net
 suite67-cf.emarsys.net
+suite7-cf.emarsys.net
 suite7.emarsys.net
 suite8.emarsys.net
 suite9.emarsys.net
@@ -18635,7 +18615,6 @@ summer-plus.net
 sumo.com
 suning.com
 sunmaker.com
-sunrabike.com
 suntimes.com
 suo.fyi
 suo.im
@@ -18793,7 +18772,6 @@ swscan.apple.com
 swsig.com
 swsig.de
 swupmf.adobe.com
-sxyprn.life
 sy.pe
 sy.to
 syandus.com
@@ -18941,7 +18919,6 @@ tag.partner.mairdumont.com
 tag.shopping-feed.com
 tagbuilder.io
 tage.playstation.com
-taggpro.me
 tagli.net
 tagly.us
 tagm.eduscho.at
@@ -19090,7 +19067,6 @@ telega.io
 telegra.ph
 telegram.me
 telegram.org
-telegramviral.com
 telegraph.co.uk
 teleko.me
 telemetry-incoming.r53-2.services.mozilla.com
@@ -19148,7 +19124,6 @@ tg1.premium.dc11.wix.com
 tgam.ca
 tgbe.link
 tgd.bz
-tgdgacor.com
 tglink.io
 tgmy.my
 tgov.us
@@ -19198,9 +19173,7 @@ thein.fo
 thejoekuskie.com
 thekb.co.uk
 thekrew.net
-thekreww.com
 thelegends.land
-thelinkmaster.com
 theme-shop.coffeecup.com
 themeforest.net
 themegrill.com
@@ -19299,7 +19272,6 @@ tiktok.com
 tiktokcdn.com
 tiktokv.com
 tiky.cc
-tikybio.com
 tile-service.weather.microsoft.com
 tiles.mapbox.com
 tiles.services.mozilla.com
@@ -19389,7 +19361,6 @@ tinyurl.dev
 tinyurl.ee
 tinyurl.hu
 tinyurl.mobi
-tinyurl.my
 tinyurl.rocks
 tinyurl.se
 tinyurl.smart-home.com.co
@@ -19422,7 +19393,6 @@ tj-bet88.store
 tj-in-f14.1e100.net
 tj.wtf
 tjzuh.com
-tkla.be
 tklinks.com
 tkno.co
 tkopod.co
@@ -19434,6 +19404,7 @@ tkx.apis.anvato.net
 tkz.es
 tl.gd
 tl.statcounter.com
+tl.tradetracker.net
 tlc.com
 tld-list.com
 tldr.sk
@@ -19513,7 +19484,6 @@ today.com
 today.line.me
 tofukko.r.ribbon.to
 tog.li
-togoto.us
 tohle.de
 toi.in
 token-dispenser-mirror.herokuapp.com
@@ -19678,11 +19648,14 @@ track.trafficguard.ai
 track.ucas.com
 track.webgains.com
 track01.engagelab.email
+track02.engagelab.email
 track2.sendcloud.net
 track3.bsplegalmarketing.com
 track3.davydovlaw.com
 track34102166105.effiliation.com
+track34102167160.effiliation.com
 track35190150.effiliation.com
+track35201101145.effiliation.com
 trackcmp.net
 trackdynamiclinks.com
 trackeame.com
@@ -19795,15 +19768,12 @@ tribn.ir
 tribpub.com
 trick.ly
 trickbd.com
-trieuview.life
 triggerbee.com
 trim.cx
-trimify.xyz
 trimlink.ai
 trimlink.co.uk
 trimlink.net
 trimlynk.com
-trimmer.to
 trimrly.com
 trims.me
 trimuly.com
@@ -19813,7 +19783,6 @@ trimurls.com
 tripadvisor.co.uk
 tripadvisor.com
 tripod.com
-trisula88short.xyz
 trizlink.com
 trk-eu.customer.io
 trk.affapp.io
@@ -19823,10 +19792,8 @@ trk.bc.footlocker.de
 trk.clptrk.com
 trk.cp20.com
 trk.ecomm.lenovo.com
-trk.effiflw.com
 trk.esn.com
 trk.genieshopping.com
-trk.innodsk.com
 trk.klclick.com
 trk.mg.aadvantageeshopping.com
 trk.musvccustom.net
@@ -19836,7 +19803,6 @@ trk.specialized.com
 trk.sveltelinks.com
 trk.teonea.fr
 trk.thewanderclub.com
-trk.vibebusi.com
 trk.wewotrk.com
 trk2.genieshopping.com
 trk24.com
@@ -19860,7 +19826,6 @@ truecaller.com
 trueurl.com
 trueurl.in
 trunc.it
-truongthanhlen.live
 trust-provider.com
 trustafy.link
 truste.com
@@ -19904,6 +19869,7 @@ tsz4.me
 tt.gt
 tt.vg
 ttad.me
+ttbad.com
 ttc.is
 ttcclear.io
 ttco.io
@@ -20023,7 +19989,6 @@ twtr.in
 twtr.to
 twurl.cc
 twurl.net
-twurl.nl
 tx.163.com
 tx0.org
 tx2.a.kwimgs.com
@@ -20086,7 +20051,6 @@ u4r.net
 u4y.ch
 u6571834.ct.sendgrid.net
 u6e.de
-u6v.cn
 u9x.wtf
 uabio.me
 uafly.co
@@ -20096,7 +20060,6 @@ uaprof.sonymobile.com
 uarel.com
 ub0.cc
 ubb-cdn.exponea.com
-ubbk.xyz
 ubd.one
 ubidata.link
 ubisoft-orbit-savegames.s3.amazonaws.com
@@ -20174,7 +20137,6 @@ ulmt.in
 ultimateaderaser.com
 ultra.bo
 ultraiso.net
-ultrashort.me
 ulu.com
 ulvis.net
 umapa.pl
@@ -20209,6 +20171,8 @@ uni.cf
 uni.ms
 unibytes.com
 unicycle.to
+unilever2.demdex.net
+unilever3.demdex.net
 unim.ma
 unimma.link
 union-click.jd.com
@@ -20235,7 +20199,6 @@ unpixly.com
 unpkg.com
 unpkg.zhimg.com
 uns.apsis.one
-unshort.site
 unsololink.com
 unsp1ash.net
 unspalsh.net
@@ -20328,7 +20291,6 @@ upt.sh
 uptime.com
 uptimerobot.com
 uptobox.com
-uptolink.one
 uptolink1.com
 uptoplink.com
 uptostream.com
@@ -20377,7 +20339,6 @@ url-shortener-theta-silk.vercel.app
 url-shortener-two-ashen.vercel.app
 url-shortener.freebusinessapps.net
 url-shortener.in
-url-shortener.info
 url-shortener.me
 url-shortening-api-challenge-intermediate.vercel.app
 url-shortening.com
@@ -20492,6 +20453,7 @@ urlbit.co
 urlbit.io
 urlbit.online
 urlbit.pro
+urlbox.cc
 urlbrief.com
 urlbutter.link
 urlc.net
@@ -20500,10 +20462,8 @@ urlchecker.info
 urlco.co
 urlcort.com
 urlcrop.com
-urlcut.app
 urlcut.at
 urlcut.ch
-urlcut.com
 urlday.com
 urldeclic.com
 urldefense.com
@@ -20522,7 +20482,6 @@ urlgeni.us
 urlgit.com
 urlgo.fr
 urlhaus.abuse.ch
-urlhawk.com
 urlhub-rouge.vercel.app
 urlhub.ai
 urlhum.com
@@ -20567,7 +20526,6 @@ urlpi.com
 urlpoints.com
 urlq.com
 urlr.me
-urlra.com
 urlro.com
 urlroot.com
 urls-short.de
@@ -20604,7 +20562,6 @@ urlshortener.biz
 urlshortener.bnpparibas
 urlshortener.co.uk
 urlshortener.mahamafzar.com
-urlshortener.pro
 urlshortenertool.com
 urlshortenervip.com
 urlshortening.webalias.com
@@ -20853,7 +20810,6 @@ v4.download.windowsupdate.com
 v5-novelapp.fqnovelvod.com
 v6-fq-tts.fqnovelvod.com
 v6.pic.upqzfile.com
-v68.io
 v6lvs.com
 v7.stats.avast.com
 v7c.cn
@@ -20979,7 +20935,6 @@ vice.com
 vid.lu
 vid.pr0gramm.com
 vid4u.net
-vidcy.co
 video-api.yql.yahoo.com
 video-edge-ea0fad.pdx01.abs.hls.ttvnw.net
 video-fa.scdn.co
@@ -21072,7 +21027,6 @@ viprupiah138.net
 vipshort.in
 vipslot4d.site
 viraatlabs.com
-viralme.me
 viraln.co
 viralpep.com
 viralurl.com
@@ -21114,7 +21068,6 @@ vkei.eu
 vkik.com
 vklinks.com
 vkontakte.ru
-vl.am
 vl.api.np.km.playstation.net
 vla.lu
 vlab.pp.ru
@@ -21145,7 +21098,6 @@ vnmedia.ign.com
 vns.im
 vnshortener.com
 vntyfr.com
-vnvodich.life
 vnxy.me
 vo.la
 voces.huffingtonpost.com
@@ -21262,7 +21214,6 @@ w0o.de
 w1.sndcdn.com
 w1p.fr
 w2link.com
-w2u.io
 w3.cdn.anvato.net
 w3.org
 w3dv.com
@@ -21286,7 +21237,6 @@ wac.edgecastcdn.net
 wacom.com
 wahoowa.net
 waiting.bithumb.com
-wakgengs.pro
 wal.ee
 walgreens.com
 walk.sc
@@ -21321,7 +21271,6 @@ wapo.st
 wapp.to
 wappass.baidu.com
 waptrick.com
-wapurl.co.uk
 warby.me
 warez-bb.org
 warp.plus
@@ -21672,7 +21621,6 @@ wmv.walmart.com
 wn-in-f14.1e100.net
 wn.nr
 wnba.com
-wndhj.top
 wndt.nl
 wns-academy.live
 wo.ws
@@ -21784,7 +21732,6 @@ wun.io
 wunderground.com
 wuniw.com
 wup.imtt.qq.com
-wurl.io
 wurl.nl
 wurlie.net
 wurlz.com
@@ -23383,7 +23330,6 @@ xflight.xboxlive.com cert.mgt.xboxlive.com
 xfru.it
 xg4ken.com
 xgam.es
-xgd.in
 xgwqf.com
 xhamster.com
 xi.ht
@@ -23398,7 +23344,6 @@ xify.co
 xing.com
 xinghua.plus
 xinhuanet.com
-xip.li
 xiqi.us
 xj-n-tax.gov.cn
 xk.me
@@ -23459,7 +23404,6 @@ xr.com
 xrds.ca
 xrefs.live
 xrl.cz
-xrl.in
 xrl.us
 xronia.com
 xrshort.eu
@@ -23496,7 +23440,6 @@ xxxdwz.co
 xxxdwz.com
 xxxl.ink
 xy.ar
-xy2.eu
 xycdn.com.gslb.kuiniuca.com
 xyq.163.com
 xywy.com
@@ -23542,7 +23485,6 @@ yc.ms
 ye.pe
 yeah.163.com
 yeca.eu
-yect.com
 yellowbook.com
 yelp.com
 yelp.to
@@ -23666,7 +23608,6 @@ yun.duiba.com.cn
 yunfile.com
 yunjiasu-cdn.net
 yuque.com
-yurl.bio
 yurl.in
 yusite.my.id
 yvjycr.com
@@ -23821,7 +23762,6 @@ zjuw.me
 zkr.cz
 zkrat.me
 zkrt.cz
-zlink.fun
 zln.do
 zlnk.com
 zlr.my
@@ -23879,7 +23819,6 @@ zubbit.io
 zuitte.com
 zuitte.io
 zuki.ie
-zulu.bio
 zum.bi
 zuplo.link
 zurb.us
