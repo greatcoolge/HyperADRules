@@ -3490,6 +3490,8 @@
 @@||dot.gov^
 @@||dot.tk^
 @@||dotcomsecrets.com^
+@@||dotcounter.douyucdn.cn^
+@@||dotserver.douyucdn.cn^
 @@||doubanio.com^
 @@||doublecklick.net^
 @@||down.360safe.com^
@@ -8274,6 +8276,7 @@
 @@||rt.com^
 @@||rt.vuukle.com^
 @@||rtam-collector.appspot.com^
+@@||rtbapi.douyucdn.cn^
 @@||rte.ch^
 @@||rtmp.cloud.vimeo.com^
 @@||rtss-prod.jioconnect.com^
