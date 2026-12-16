@@ -2637,7 +2637,6 @@
 @@||apt.sonarr.tv^
 @@||apticirl.com^
 @@||aptsbyusu.com^
-@@||apurl.in^
 @@||apzones.com^
 @@||aqariads.com^
 @@||aquacard.co.uk^
@@ -3364,7 +3363,6 @@
 @@||biolink.cloud^
 @@||biolink.com.do^
 @@||biolink.domestic.com.tr^
-@@||biolink.page^
 @@||biolink.palcurr.com^
 @@||biolink.webtena.com^
 @@||biolinkexp.com^
@@ -4700,7 +4698,6 @@
 @@||cit.to^
 @@||citi.asia^
 @@||citimobile.d2.sc.omtrdc.net^
-@@||citly.me^
 @@||citrix.com^
 @@||cityreach.in^
 @@||cius.in^
@@ -4907,7 +4904,6 @@
 @@||clips.twitch.tv^
 @@||clips4sale.com^
 @@||clipurl.com^
-@@||clipurl.us^
 @@||clipy.cx^
 @@||cliq.ing^
 @@||cliq.page^
@@ -6410,7 +6406,6 @@
 @@||dukehealthwiki.com^
 @@||dun.163.com^
 @@||dun.cx^
-@@||dunia.li^
 @@||duo.nl^
 @@||duopro.io^
 @@||durl.in^
@@ -8620,7 +8615,6 @@
 @@||govtrack.us^
 @@||gowat.ch^
 @@||gowedia.link^
-@@||gowes.in^
 @@||gp.se^
 @@||gpaylink.com^
 @@||gph.to^
@@ -10523,7 +10517,6 @@
 @@||kinja-debug.firebaseio.com^
 @@||kinja.com^
 @@||kinky-pipes.com^
-@@||kinnto.me^
 @@||kirimlink.com^
 @@||kirr.co^
 @@||kisa-link.com^
@@ -10592,7 +10585,6 @@
 @@||klinko.io^
 @@||klmf.ly^
 @@||klni.tr^
-@@||klpt.io^
 @@||klykn.me^
 @@||km.gravatar.com^
 @@||kmart.com.au^
@@ -15610,6 +15602,7 @@
 @@||qzs.qq.com^
 @@||qzxva.com^
 @@||r-7.co^
+@@||r-txt.com^
 @@||r.akipam.com^
 @@||r.audible.de^
 @@||r.babscon.com^
@@ -16473,6 +16466,7 @@
 @@||safelinkearn.com^
 @@||safelinking.net^
 @@||safelinku.com^
+@@||safely.to^
 @@||saferurl.net^
 @@||safeurl.ch^
 @@||safl.it^
@@ -20002,7 +19996,6 @@
 @@||twitch.amazon.com^
 @@||twitch.tv^
 @@||twitchy.com^
-@@||twitspin.win^
 @@||twitter.com^
 @@||twitthis.com^
 @@||twiturl.de^
@@ -20470,7 +20463,6 @@
 @@||url6x.com^
 @@||url724.link^
 @@||url777x.com^
-@@||url77xx.com^
 @@||url7x.com^
 @@||urla.ru^
 @@||urladda.com^

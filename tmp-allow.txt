@@ -1097,7 +1097,6 @@
 @@||apsense.cc^
 @@||apticirl.com^
 @@||aptsbyusu.com^
-@@||apurl.in^
 @@||apzones.com^
 @@||aqariads.com^
 @@||aqva.pl^
@@ -1460,7 +1459,6 @@
 @@||biolink.cloud^
 @@||biolink.com.do^
 @@||biolink.domestic.com.tr^
-@@||biolink.page^
 @@||biolink.palcurr.com^
 @@||biolink.webtena.com^
 @@||biolinkexp.com^
@@ -2057,7 +2055,6 @@
 @@||cisn.co^
 @@||cit.to^
 @@||citi.asia^
-@@||citly.me^
 @@||cityreach.in^
 @@||cius.in^
 @@||civ.link^
@@ -2223,7 +2220,6 @@
 @@||clipperlink.com^
 @@||clips4sale.com^
 @@||clipurl.com^
-@@||clipurl.us^
 @@||clipy.cx^
 @@||cliq.ing^
 @@||cliq.page^
@@ -2928,7 +2924,6 @@
 @@||dukehealthwiki.com^
 @@||dun.163.com^
 @@||dun.cx^
-@@||dunia.li^
 @@||duopro.io^
 @@||durl.in^
 @@||dus.im^
@@ -3947,7 +3942,6 @@
 @@||govhub.me^
 @@||gowat.ch^
 @@||gowedia.link^
-@@||gowes.in^
 @@||gpaylink.com^
 @@||gph.to^
 @@||gplbaba.com^
@@ -4888,7 +4882,6 @@
 @@||kings.tn^
 @@||kingurl.xyz^
 @@||kinky-pipes.com^
-@@||kinnto.me^
 @@||kirimlink.com^
 @@||kirr.co^
 @@||kisa-link.com^
@@ -4944,7 +4937,6 @@
 @@||klinko.io^
 @@||klmf.ly^
 @@||klni.tr^
-@@||klpt.io^
 @@||klykn.me^
 @@||kmcpwe.online^
 @@||kmi.mobi^
@@ -7799,6 +7791,7 @@
 @@||qzs.qq.com^
 @@||qzxva.com^
 @@||r-7.co^
+@@||r-txt.com^
 @@||r.akipam.com^
 @@||r.audible.de^
 @@||r.babscon.com^
@@ -8304,6 +8297,7 @@
 @@||safelinkearn.com^
 @@||safelinking.net^
 @@||safelinku.com^
+@@||safely.to^
 @@||saferurl.net^
 @@||safeurl.ch^
 @@||safl.it^
@@ -10424,7 +10418,6 @@
 @@||twimgv.com^
 @@||twirl.otee.dev^
 @@||twishx.com^
-@@||twitspin.win^
 @@||twitthis.com^
 @@||twiturl.de^
 @@||twixar.com^
@@ -10751,7 +10744,6 @@
 @@||url6x.com^
 @@||url724.link^
 @@||url777x.com^
-@@||url77xx.com^
 @@||url7x.com^
 @@||urla.ru^
 @@||urladda.com^

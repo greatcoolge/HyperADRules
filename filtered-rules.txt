@@ -2631,7 +2631,6 @@ apt.izzysoft.de
 apt.sonarr.tv
 apticirl.com
 aptsbyusu.com
-apurl.in
 apzones.com
 aqariads.com
 aquacard.co.uk
@@ -3358,7 +3357,6 @@ biolink.blog
 biolink.cloud
 biolink.com.do
 biolink.domestic.com.tr
-biolink.page
 biolink.palcurr.com
 biolink.webtena.com
 biolinkexp.com
@@ -4694,7 +4692,6 @@ cisn.co
 cit.to
 citi.asia
 citimobile.d2.sc.omtrdc.net
-citly.me
 citrix.com
 cityreach.in
 cius.in
@@ -4901,7 +4898,6 @@ clips-media-assets2.twitch.tv
 clips.twitch.tv
 clips4sale.com
 clipurl.com
-clipurl.us
 clipy.cx
 cliq.ing
 cliq.page
@@ -6404,7 +6400,6 @@ duitwow.site
 dukehealthwiki.com
 dun.163.com
 dun.cx
-dunia.li
 duo.nl
 duopro.io
 durl.in
@@ -8614,7 +8609,6 @@ govhub.me
 govtrack.us
 gowat.ch
 gowedia.link
-gowes.in
 gp.se
 gpaylink.com
 gph.to
@@ -10517,7 +10511,6 @@ kingworldnews.com
 kinja-debug.firebaseio.com
 kinja.com
 kinky-pipes.com
-kinnto.me
 kirimlink.com
 kirr.co
 kisa-link.com
@@ -10586,7 +10579,6 @@ kliky.co
 klinko.io
 klmf.ly
 klni.tr
-klpt.io
 klykn.me
 km.gravatar.com
 kmart.com
@@ -15604,6 +15596,7 @@ qzonestyle.gtimg.cn
 qzs.qq.com
 qzxva.com
 r-7.co
+r-txt.com
 r.akipam.com
 r.audible.de
 r.babscon.com
@@ -16467,6 +16460,7 @@ safelinkconverter.com
 safelinkearn.com
 safelinking.net
 safelinku.com
+safely.to
 saferurl.net
 safeurl.ch
 safl.it
@@ -19996,7 +19990,6 @@ twishx.com
 twitch.amazon.com
 twitch.tv
 twitchy.com
-twitspin.win
 twitter.com
 twitthis.com
 twiturl.de
@@ -20464,7 +20457,6 @@ url666x.com
 url6x.com
 url724.link
 url777x.com
-url77xx.com
 url7x.com
 urla.ru
 urladda.com
