@@ -3040,7 +3040,6 @@ b51.tw
 b54.in
 b6.me
 b6e.cn
-b9d.me
 baas.kr
 babblecase.com
 babel.team
@@ -3091,6 +3090,7 @@ banners.funimation.com
 banners.livepartners.com
 banners.spiceworks.com
 baoyung.com
+bapi-01.moengage.com
 bapi-02.moengage.com
 bapi-04.moengage.com
 bapi.flipboard.com
@@ -3664,7 +3664,6 @@ boldphoto.link
 bolstr.online
 bolt.dropbox.com
 boltsly.com
-bom.so
 bom88.store
 bomis.snap.com
 bonai.re
@@ -4289,7 +4288,6 @@ cdn.fluidplayer.com
 cdn.flurry.com
 cdn.fontawesome.com
 cdn.friendbuy.com
-cdn.ftspecialist.exponea.com
 cdn.fwupd.org
 cdn.gatehousemedia.com
 cdn.gigya.commes.122.2o7.net
@@ -4774,7 +4772,6 @@ click.e.usa.experian.com
 click.em.blizzard.com
 click.em.samsclub.com
 click.email.jcpenney.com
-click.email.microsoftemail.com
 click.emcom.bankofamerica.com
 click.esky.com
 click.fidelityinvestments.com
@@ -5517,7 +5514,6 @@ custhelp.com
 custody.coinbase.com
 custom.bnc.lt
 customerevents.netflix.com
-customers.my
 customtraffic.impactradius.com
 cut-ly.com
 cut.by
@@ -8951,7 +8947,6 @@ hhbb.info
 hhbw.io
 hhs.gov
 hi.fan
-hi.kktv.to
 hi.sat.cool
 hi.statcounter.com
 hi4.in
@@ -9497,7 +9492,6 @@ image.box.xiaomi.com
 image.dcinside.com
 image.elephantjournal.com
 image.em.funimation.com
-image.email.microsoftemail.com
 image.engage.xbox.com
 image.exacttarget.com
 image.game.uc.cn
@@ -10683,7 +10677,6 @@ kutt.appinn.com
 kutt.ar-email.com.br
 kutt.cengo.dev
 kutt.chatforma.com
-kutt.co.in
 kutt.comodo.com
 kutt.crmgroup.ru
 kutt.csweb.cloud
@@ -11934,6 +11927,7 @@ m-s6iau.custobar.com
 m-sdcm5.custobar.com
 m-sgd5h.custobar.com
 m-she3s.custobar.com
+m-so.custobar.com
 m-szy.custobar.com
 m-tfe.custobar.com
 m-tmsif.custobar.com
@@ -12812,7 +12806,6 @@ mkt.me
 mkt.to
 mkt7185.com
 mktcloud.c.huawei.com
-mkto-ab010150.com
 mkto-ab010164.com
 mkto-ab020242.com
 mkto-ab040081.com
@@ -12830,6 +12823,7 @@ mkto-ab240112.com
 mkto-ab250115.com
 mkto-ab250167.com
 mkto-ab300154.com
+mkto-ab350042.com
 mkto-ab390033.com
 mkto-ab410098.com
 mkto-ab420198.com
@@ -12847,15 +12841,18 @@ mkto-ab570128.com
 mkto-ab580004.com
 mkto-ab630042.com
 mkto-ab680085.com
-mkto-abj0022.com
+mkto-ab690132.com
+mkto-abm0229.com
 mkto-cs0007.com
 mkto-d0071.com
 mkto-h0163.com
 mkto-lon020062.com
 mkto-lon020336.com
+mkto-lon030249.com
 mkto-lon030291.com
 mkto-lon040102.com
 mkto-lon050143.com
+mkto-lon060213.com
 mkto-lon070075.com
 mkto-lon080059.com
 mkto-lon090040.com
@@ -12864,7 +12861,6 @@ mkto-mlm10010008.com
 mkto-mlm10030005.com
 mkto-mlm10040018.com
 mkto-nld1010057.com
-mkto-nld1020025.com
 mkto-nld1020084.com
 mkto-nld1020138.com
 mkto-nld1020182.com
@@ -12895,6 +12891,7 @@ mkto-sj290167.com
 mkto-sj310061.com
 mkto-sj320080.com
 mkto-sj330006.com
+mkto-sj360142.com
 mkto-sj380103.com
 mkto-sjg0030.com
 mkto-sjh0178.com
@@ -16133,6 +16130,7 @@ rover.ebay.es
 rover.ebay.ie
 rover.ebay.it
 rows.com
+rozetka-cdn.exponea.com
 rozhl.as
 rpd.ink
 rpetri.ch
@@ -16165,7 +16163,6 @@ rtam-collector.appspot.com
 rtbapi.douyucdn.cn
 rtc.la
 rte.ch
-rtfo.site
 rtk.tools
 rtmp.cloud.vimeo.com
 rtr.sh
@@ -17160,7 +17157,6 @@ shorten.rest
 shorten.teknik.io
 shorten.tv
 shortened.website
-shortenedlinks.com
 shortenedurl.me
 shortener-url.com
 shortener.amplittlegiant.com
@@ -17240,7 +17236,6 @@ shortlink.ibc.dk
 shortlink.is
 shortlink.net
 shortlink.one
-shortlink.ovh
 shortlink.sbs
 shortlink.uk
 shortlink1.com
@@ -17541,6 +17536,7 @@ sites.google.com
 sites.hscoscdn-ap1.net
 sites.hscoscdn-eu1.net
 sites.hscoscdn-na2.net
+sites.hscoscdn-na3.net
 sites.hscoscdn00.net
 sites.hscoscdn10.net
 sites.hscoscdn20.net
@@ -19666,7 +19662,6 @@ track2.sendcloud.net
 track3.bsplegalmarketing.com
 track3.davydovlaw.com
 track34102166105.effiliation.com
-track34102167160.effiliation.com
 track35190150.effiliation.com
 trackcmp.net
 trackdynamiclinks.com
@@ -20452,7 +20447,6 @@ url5.eu
 url5.org
 url50.com
 url56x.com
-url647.xyz
 url666x.com
 url6x.com
 url724.link
