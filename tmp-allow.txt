@@ -1318,7 +1318,6 @@
 @@||bannercho.com^
 @@||banners.livepartners.com^
 @@||baoyung.com^
-@@||bapi-01.moengage.com^
 @@||bapi-02.moengage.com^
 @@||bapi-04.moengage.com^
 @@||baratun.de^
@@ -1942,6 +1941,7 @@
 @@||cdn.eu1.exponea.com^
 @@||cdn.exponea.com^
 @@||cdn.ferrari.com^
+@@||cdn.ftspecialist.exponea.com^
 @@||cdn.jsdelivr.net^
 @@||cdn.mie.exponea.com^
 @@||cdn.network.exponea.com^
@@ -2154,6 +2154,7 @@
 @@||click.royalcaribbeanmarketing.com^
 @@||click.s.kohls.com^
 @@||click.s91.exacttarget.com^
+@@||click.simba.taobao.com^
 @@||click.singoo.cc^
 @@||click.snapshat.com^
 @@||click.taobao.com^
@@ -2975,7 +2976,6 @@
 @@||earnestwiles.com^
 @@||earnfly.net^
 @@||earnpays.com^
-@@||earnshort.site^
 @@||earnshorter.com^
 @@||earnshortly.com^
 @@||earnwithlink.com^
@@ -4599,7 +4599,6 @@
 @@||itapipo.ca^
 @@||itari.co^
 @@||itdad.info^
-@@||itdmusic.top^
 @@||item.taobao.com^
 @@||iterasi.net^
 @@||itgreen.com.vn^
@@ -6311,6 +6310,7 @@
 @@||mkto-ab450015.com^
 @@||mkto-ab460165.com^
 @@||mkto-ab530057.com^
+@@||mkto-ab550140.com^
 @@||mkto-ab550184.com^
 @@||mkto-ab560068.com^
 @@||mkto-ab570052.com^
@@ -6355,6 +6355,7 @@
 @@||mkto-sj080251.com^
 @@||mkto-sj090132.com^
 @@||mkto-sj130243.com^
+@@||mkto-sj140007.com^
 @@||mkto-sj170174.com^
 @@||mkto-sj180011.com^
 @@||mkto-sj200201.com^
@@ -6368,7 +6369,6 @@
 @@||mkto-sj310061.com^
 @@||mkto-sj320080.com^
 @@||mkto-sj330006.com^
-@@||mkto-sj360142.com^
 @@||mkto-sj380103.com^
 @@||mkto-sjg0030.com^
 @@||mkto-sjh0178.com^
@@ -8990,7 +8990,6 @@
 @@||sites.hscoscdn-ap1.net^
 @@||sites.hscoscdn-eu1.net^
 @@||sites.hscoscdn-na2.net^
-@@||sites.hscoscdn-na3.net^
 @@||sites.hscoscdn00.net^
 @@||sites.hscoscdn10.net^
 @@||sites.hscoscdn20.net^
@@ -9977,7 +9976,6 @@
 @@||tinyuri.com^
 @@||tinyurl.com^
 @@||tinyurl.dev^
-@@||tinyurl.direct^
 @@||tinyurl.ee^
 @@||tinyurl.hu^
 @@||tinyurl.mobi^
@@ -11288,7 +11286,6 @@
 @@||webep1.com^
 @@||webfiles.gamebanana.com^
 @@||webflow.grsm.io^
-@@||webi.li^
 @@||webinfos.info^
 @@||weblink.biz^
 @@||webmienphi.net^
