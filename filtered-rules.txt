@@ -13441,6 +13441,7 @@ naverapp.naver.com
 navercast.naver.com
 navismithapis-cdn.com
 nawala.my
+nawalaku.com
 nayemador.com
 nazwa.pl
 nb.gravatar.com
@@ -16026,7 +16027,6 @@ revisit.work
 revlk.com
 revly.click
 revr.ec
-revrocket.eq-aibridge.com
 rewards.xbox.com
 rewardtk.com
 rexdl.com
@@ -16564,7 +16564,6 @@ sc-apps.sonymobile.com
 sc.l.soundcloud.com
 sc.mp
 sc.org
-sc.ts460.com
 sc02.alicdn.com
 sc115.com
 sc1o.com
@@ -16866,7 +16865,6 @@ servepics.com
 server-54-230-93-120.fra2.r.cloudfront.net
 serveracts.net
 serverfault.com
-serverluar.com
 serverluar.net
 serverstatus.apple.com
 service.biv.sony.tv
@@ -17973,7 +17971,6 @@ sponsored-ads.amazon.in
 sponsored-ads.amazon.it
 sponsored-ads.amazon.sa
 sponsored-ads.amazon.sg
-spoo.me
 spoprod-a.akamaihd.net
 sport.onet.pl
 sport.pl

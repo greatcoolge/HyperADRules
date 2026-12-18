@@ -6681,6 +6681,7 @@
 @@||nav.porsche.com^
 @@||naver.me^
 @@||nawala.my^
+@@||nawalaku.com^
 @@||nbanner.link^
 @@||nbc4dc.com^
 @@||nbcbay.com^
@@ -8040,7 +8041,6 @@
 @@||revlk.com^
 @@||revly.click^
 @@||revr.ec^
-@@||revrocket.eq-aibridge.com^
 @@||rewardtk.com^
 @@||reyeshehadtwobri.com^
 @@||rfj.tips^
@@ -8345,7 +8345,6 @@
 @@||sbz.kr^
 @@||sc.mp^
 @@||sc.org^
-@@||sc.ts460.com^
 @@||sc1o.com^
 @@||scalboostclub.com^
 @@||scalelink.fr^
@@ -8460,7 +8459,6 @@
 @@||servedby.flashtalking.com^
 @@||servedby.o2.co.uk^
 @@||serveracts.net^
-@@||serverluar.com^
 @@||serverluar.net^
 @@||serverstatus.apple.com^
 @@||service.mkey.163.com^
@@ -9259,7 +9257,6 @@
 @@||sponsored-ads.amazon.it^
 @@||sponsored-ads.amazon.sa^
 @@||sponsored-ads.amazon.sg^
-@@||spoo.me^
 @@||sportrock-links.com^
 @@||sports.163.com^
 @@||spoti.fi^
