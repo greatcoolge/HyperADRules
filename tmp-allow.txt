@@ -453,7 +453,6 @@
 @@||aax-eu.amazon.sa^
 @@||aax-eu.amazon.se^
 @@||aax-events-cell01-cf.ap-southeast.3px.axp.amazon-adsystem.com^
-@@||aax-events-cell01-cf.ap-southeast.aps.axp.amazon-adsystem.com^
 @@||aax-events-cell01-cf.eu-central.3px.axp.amazon-adsystem.com^
 @@||aax-events-cell01-cf.eu-south.ono.axp.amazon-adsystem.com^
 @@||aax-events-cell01-cf.eu-west.aps.axp.amazon-adsystem.com^
@@ -858,6 +857,7 @@
 @@||alum.li^
 @@||alvinwanjala.com^
 @@||alwaysbizcard.com^
+@@||alx-cdn.exponea.com^
 @@||am.lol^
 @@||amapps.uk^
 @@||amarurl.com^
@@ -887,6 +887,7 @@
 @@||amritlink.xyz^
 @@||amtb.de^
 @@||amz.icu^
+@@||amz.run^
 @@||amz.tf^
 @@||amzn.asia^
 @@||amzn.com^
@@ -1939,11 +1940,9 @@
 @@||cdn.braze.eu^
 @@||cdn.cnbj1.fds.api.mi-img.com^
 @@||cdn.deepseek.com^
-@@||cdn.e-pfg.exponea.com^
 @@||cdn.eu1.exponea.com^
 @@||cdn.exponea.com^
 @@||cdn.ferrari.com^
-@@||cdn.ftspecialist.exponea.com^
 @@||cdn.jsdelivr.net^
 @@||cdn.mie.exponea.com^
 @@||cdn.network.exponea.com^
@@ -2074,6 +2073,7 @@
 @@||cl.s10.exct.net^
 @@||cl.s11.exct.net^
 @@||cl.s12.exct.net^
+@@||cl.s13.exct.net^
 @@||cl.s50.exct.net^
 @@||cl.s51.exct.net^
 @@||cl.s6.exct.net^
@@ -2155,7 +2155,6 @@
 @@||click.royalcaribbeanmarketing.com^
 @@||click.s.kohls.com^
 @@||click.s91.exacttarget.com^
-@@||click.simba.taobao.com^
 @@||click.singoo.cc^
 @@||click.snapshat.com^
 @@||click.taobao.com^
@@ -2261,7 +2260,6 @@
 @@||cloudnary.net^
 @@||cloudnery.net^
 @@||cloudradar.net^
-@@||cloudshrinker.com^
 @@||clourls.com^
 @@||clpr.tn^
 @@||clps.app^
@@ -6319,7 +6317,6 @@
 @@||mkto-ab630042.com^
 @@||mkto-ab680085.com^
 @@||mkto-ab690132.com^
-@@||mkto-abm0229.com^
 @@||mkto-cs0007.com^
 @@||mkto-d0071.com^
 @@||mkto-h0163.com^
@@ -6362,7 +6359,6 @@
 @@||mkto-sj210111.com^
 @@||mkto-sj210170.com^
 @@||mkto-sj240021.com^
-@@||mkto-sj250062.com^
 @@||mkto-sj270080.com^
 @@||mkto-sj290040.com^
 @@||mkto-sj290167.com^
@@ -9024,6 +9020,7 @@
 @@||skrfabu.top^
 @@||skrill.com^
 @@||skro.in^
+@@||skroc.pl^
 @@||sku.su^
 @@||skunk.im^
 @@||skx.vercel.app^
@@ -10782,6 +10779,7 @@
 @@||urlifypoint.com^
 @@||urlifys.com^
 @@||urlin.bio^
+@@||urlin.it^
 @@||urlink-short.vercel.app^
 @@||urlintel.com^
 @@||urlio.co^
@@ -11401,6 +11399,7 @@
 @@||world.qpic.cn^
 @@||worldpay.live^
 @@||worrysolve.com^
+@@||wounofoarausooy.net^
 @@||wow.doctor^
 @@||wow.link^
 @@||wowly.co.in^
@@ -11829,6 +11828,7 @@
 @@||yourls.newstargeted.com^
 @@||yourls.org^
 @@||yourls.ph-freiburg.de^
+@@||yourls.pro^
 @@||yourls.website^
 @@||yourwish.es^
 @@||yous.ee^

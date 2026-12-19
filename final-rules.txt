@@ -698,7 +698,6 @@
 @@||aax-eu.amazon.sa^
 @@||aax-eu.amazon.se^
 @@||aax-events-cell01-cf.ap-southeast.3px.axp.amazon-adsystem.com^
-@@||aax-events-cell01-cf.ap-southeast.aps.axp.amazon-adsystem.com^
 @@||aax-events-cell01-cf.eu-central.3px.axp.amazon-adsystem.com^
 @@||aax-events-cell01-cf.eu-south.ono.axp.amazon-adsystem.com^
 @@||aax-events-cell01-cf.eu-west.aps.axp.amazon-adsystem.com^
@@ -1379,6 +1378,7 @@
 @@||alum.li^
 @@||alvinwanjala.com^
 @@||alwaysbizcard.com^
+@@||alx-cdn.exponea.com^
 @@||am-api.snapchat.com^
 @@||am.coinbase.com^
 @@||am.lol^
@@ -1996,6 +1996,7 @@
 @@||amritlink.xyz^
 @@||amtb.de^
 @@||amz.icu^
+@@||amz.run^
 @@||amz.tf^
 @@||amzn.asia^
 @@||amzn.com^
@@ -4278,7 +4279,6 @@
 @@||cdn.digitaltrends.com^
 @@||cdn.discordapp.com^
 @@||cdn.dnaindia.com^
-@@||cdn.e-pfg.exponea.com^
 @@||cdn.edgesuite.net^
 @@||cdn.embed.ly^
 @@||cdn.embedly.com^
@@ -4293,7 +4293,6 @@
 @@||cdn.flurry.com^
 @@||cdn.fontawesome.com^
 @@||cdn.friendbuy.com^
-@@||cdn.ftspecialist.exponea.com^
 @@||cdn.fwupd.org^
 @@||cdn.gatehousemedia.com^
 @@||cdn.gigya.commes.122.2o7.net^
@@ -4718,6 +4717,7 @@
 @@||cl.s10.exct.net^
 @@||cl.s11.exct.net^
 @@||cl.s12.exct.net^
+@@||cl.s13.exct.net^
 @@||cl.s50.exct.net^
 @@||cl.s51.exct.net^
 @@||cl.s6.exct.net^
@@ -4963,7 +4963,6 @@
 @@||cloudopenlabs.huawei.com^
 @@||cloudradar.net^
 @@||cloudservices.roku.com^
-@@||cloudshrinker.com^
 @@||clourls.com^
 @@||clova-blog.line.me^
 @@||clova.line.me^
@@ -12844,7 +12843,6 @@
 @@||mkto-ab630042.com^
 @@||mkto-ab680085.com^
 @@||mkto-ab690132.com^
-@@||mkto-abm0229.com^
 @@||mkto-cs0007.com^
 @@||mkto-d0071.com^
 @@||mkto-h0163.com^
@@ -12887,7 +12885,6 @@
 @@||mkto-sj210111.com^
 @@||mkto-sj210170.com^
 @@||mkto-sj240021.com^
-@@||mkto-sj250062.com^
 @@||mkto-sj270080.com^
 @@||mkto-sj290040.com^
 @@||mkto-sj290167.com^
@@ -17583,6 +17580,7 @@
 @@||skrfabu.top^
 @@||skrill.com^
 @@||skro.in^
+@@||skroc.pl^
 @@||sks.snapchat.com^
 @@||sku.su^
 @@||skunk.im^
@@ -20505,6 +20503,7 @@
 @@||urlifypoint.com^
 @@||urlifys.com^
 @@||urlin.bio^
+@@||urlin.it^
 @@||urlink-short.vercel.app^
 @@||urlintel.com^
 @@||urlio.co^
@@ -21667,6 +21666,7 @@
 @@||worldpay.live^
 @@||worrysolve.com^
 @@||woshipm.com^
+@@||wounofoarausooy.net^
 @@||wow.doctor^
 @@||wow.link^
 @@||wowly.co.in^
@@ -23585,6 +23585,7 @@
 @@||yourls.newstargeted.com^
 @@||yourls.org^
 @@||yourls.ph-freiburg.de^
+@@||yourls.pro^
 @@||yourls.website^
 @@||youronlinechoices.com^
 @@||yourwish.es^
