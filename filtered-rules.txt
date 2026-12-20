@@ -511,6 +511,7 @@
 711.is
 71a.xyz
 73.nu
+733s.com
 74i.de
 76.org
 777online.life
@@ -2539,18 +2540,14 @@ app.winred.com
 app.xiaomi.com
 app.zhuanzhuan.com
 app1a.gateway.portal.outreach.io
-app1a.outreach.io
 app1c.gateway.portal.outreach.io
 app1c.outreach.io
 app1e.gateway.portal.outreach.io
 app1e.outreach.io
-app1f.gateway.portal.outreach.io
-app1f.outreach.io
 app2.salesmanago.pl
 app2a.gateway.portal.outreach.io
 app2a.outreach.io
 app2c.gateway.portal.outreach.io
-app2c.outreach.io
 app3.salesmanago.pl
 app4.moovitapp.com
 app4cdn.moovitapp.com
@@ -3089,7 +3086,6 @@ banners.funimation.com
 banners.livepartners.com
 banners.spiceworks.com
 baoyung.com
-bapi-01.moengage.com
 bapi-02.moengage.com
 bapi-04.moengage.com
 bapi.flipboard.com
@@ -3451,7 +3447,6 @@ bittrex.com
 bittylink.com
 bittyurl.co
 bittyvi.com
-biturl.app
 biturl.in
 biturl.site
 biturl.top
@@ -3883,6 +3878,7 @@ businesssupport.snap.com
 businessweek.com
 businesswire.com
 button.like.co
+buu.lat
 buufjf.com
 buy.coinbase.com
 buy.com
@@ -3983,6 +3979,7 @@ c2-eu.piano.io
 c2.piano.io
 c212.net
 c24.cn
+c2827.dotomi.com
 c2c.fm
 c2d.in
 c2mc.link
@@ -4273,6 +4270,7 @@ cdn.destinilocators.com
 cdn.digitaltrends.com
 cdn.discordapp.com
 cdn.dnaindia.com
+cdn.e-pfg.exponea.com
 cdn.edgesuite.net
 cdn.embed.ly
 cdn.embedly.com
@@ -4777,6 +4775,7 @@ click.fidelityinvestments.com
 click.figma.com
 click.holidayinnclubemail.com
 click.icptrack.com
+click.idprotect.experian.com
 click.instantink.hpsmart.com
 click.justwatch.com
 click.klarna.de
@@ -4935,7 +4934,6 @@ cloud.video.taobao.com
 cloudcache.tencent-cloud.cn
 cloudcampus.rnd.huawei.com
 clouddn.com
-cloudfare.icu
 cloudflare-dns.com
 cloudflare.com
 cloudflareworkers.com
@@ -6672,6 +6670,7 @@ elections.huffingtonpost.com
 elegantthemes.com
 elephantjournal.com
 elev.eu
+elfdirect.com
 elink.ly
 elinks.bio
 elita.fr
@@ -6810,6 +6809,7 @@ entitlement.auth.adobe.com
 entm.ag
 entrepreneur.com
 entry-at.line.me
+envs.sh
 eo.wikipedia.com
 eohelp.link
 eonline.com
@@ -9697,12 +9697,9 @@ imlcc.link
 imo.cx
 imop.com
 imp.i104546.net
-imp.i116503.net
 imp.i154272.net
-imp.i215020.net
 imp.i254217.net
 imp.i305175.net
-imp.i310051.net
 imp.i319830.net
 imp.i326929.net
 imp.i346552.net
@@ -12820,6 +12817,7 @@ mkto-ab250115.com
 mkto-ab250167.com
 mkto-ab300154.com
 mkto-ab390033.com
+mkto-ab390037.com
 mkto-ab410098.com
 mkto-ab420198.com
 mkto-ab430186.com
@@ -12828,7 +12826,6 @@ mkto-ab440026.com
 mkto-ab440036.com
 mkto-ab450015.com
 mkto-ab460165.com
-mkto-ab550140.com
 mkto-ab550184.com
 mkto-ab560068.com
 mkto-ab570052.com
@@ -12846,6 +12843,7 @@ mkto-lon030249.com
 mkto-lon030291.com
 mkto-lon040102.com
 mkto-lon050143.com
+mkto-lon060131.com
 mkto-lon060213.com
 mkto-lon070075.com
 mkto-lon080059.com
@@ -13894,6 +13892,7 @@ nyu.edu
 nz.pool.ntp.org
 nz.sa
 nz.static.mega.co.nz
+o-link.top
 o-s.io
 o-x.fr
 o.9nl.com
@@ -16061,6 +16060,7 @@ ritmarket.com
 rivablu.net
 riverisland.com
 riz.cz
+rizchi.com
 rizy.ir
 rj99.site
 rjpl.link
@@ -17058,7 +17058,6 @@ shopnearme.us
 shopping.line.me
 shopping.naver.com
 shoppy.gg
-shoptapkich.site
 shopurls.com
 shor.td
 shorix.ru
@@ -17527,7 +17526,6 @@ sites.google.com
 sites.hscoscdn-ap1.net
 sites.hscoscdn-eu1.net
 sites.hscoscdn-na2.net
-sites.hscoscdn-na3.net
 sites.hscoscdn00.net
 sites.hscoscdn10.net
 sites.hscoscdn20.net
@@ -18602,6 +18600,7 @@ suite59.emarsys.net
 suite6.emarsys.net
 suite60.emarsys.net
 suite63.emarsys.net
+suite67-cf.emarsys.net
 suite7-cf.emarsys.net
 suite7.emarsys.net
 suite8.emarsys.net
@@ -19999,7 +19998,6 @@ txmov2.a.kwimgs.com
 txpl.us
 txt.go.sohu.com
 txtpass.com
-txtr.cc
 txul.cn
 txwk.10010.com
 txxx.ahcdn.com
@@ -20341,6 +20339,7 @@ url-shortener-theta-silk.vercel.app
 url-shortener-two-ashen.vercel.app
 url-shortener.freebusinessapps.net
 url-shortener.in
+url-shortener.info
 url-shortener.me
 url-shortening-api-challenge-intermediate.vercel.app
 url-shortening.com
@@ -20440,6 +20439,7 @@ url6x.com
 url724.link
 url777x.com
 url7x.com
+url88.online
 urla.ru
 urladda.com
 urlah.com
