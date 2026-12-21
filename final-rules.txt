@@ -1136,6 +1136,7 @@
 @@||adv.pe^
 @@||adv.sec.miui.com^
 @@||advanceautoparts.com^
+@@||advartiso.com^
 @@||advertising.com^
 @@||advertising.soundcloud.com^
 @@||advil.waze.com^
@@ -4715,7 +4716,6 @@
 @@||cl.s10.exct.net^
 @@||cl.s11.exct.net^
 @@||cl.s12.exct.net^
-@@||cl.s13.exct.net^
 @@||cl.s50.exct.net^
 @@||cl.s51.exct.net^
 @@||cl.s6.exct.net^
@@ -4955,6 +4955,7 @@
 @@||cloudmail19.netcore.co.in^
 @@||cloudmail20.netcore.co.in^
 @@||cloudmail5.netcore.co.in^
+@@||cloudnaery.net^
 @@||cloudnairy.net^
 @@||cloudnary.net^
 @@||cloudnery.net^
@@ -6199,6 +6200,7 @@
 @@||dolcegabbana.com^
 @@||dollarlink.net^
 @@||dollinx-hyperlink.vercel.app^
+@@||dolp.cc^
 @@||dolr.in^
 @@||domain-api.rebrandly.com^
 @@||domain.dot.tk^
@@ -7128,7 +7130,6 @@
 @@||fandom.com^
 @@||fandom.link^
 @@||fandw.me^
-@@||fanlink.to^
 @@||fanqienovel.com^
 @@||fansurl.com^
 @@||fantasy.premierleague.com^
@@ -10731,6 +10732,7 @@
 @@||l.mypad.in^
 @@||l.neqty.net^
 @@||l.nniq.co^
+@@||l.ouest-france.fr^
 @@||l.prageru.com^
 @@||l.qq.com^
 @@||l.swift.be^
@@ -12859,6 +12861,7 @@
 @@||mkto-mlm10010008.com^
 @@||mkto-mlm10030005.com^
 @@||mkto-mlm10040018.com^
+@@||mkto-mlm20020026.com^
 @@||mkto-nld1010057.com^
 @@||mkto-nld1020084.com^
 @@||mkto-nld1020138.com^
@@ -13707,6 +13710,7 @@
 @@||nofnec.live^
 @@||nog.im^
 @@||nokia.ly^
+@@||nolong.su^
 @@||nolp.dhl.de^
 @@||nom77.one^
 @@||nonstoppartner.net^
@@ -17580,6 +17584,7 @@
 @@||skrill.com^
 @@||skro.in^
 @@||skroc.pl^
+@@||skru.in^
 @@||sks.snapchat.com^
 @@||sku.su^
 @@||skunk.im^
@@ -23291,6 +23296,7 @@
 @@||x1337x.ws^
 @@||x19.update.netease.com^
 @@||x1a.eu^
+@@||x2c.eu^
 @@||x2l.ir^
 @@||x2t.com^
 @@||x2y.me^

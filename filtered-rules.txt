@@ -1130,6 +1130,7 @@ adv.li
 adv.pe
 adv.sec.miui.com
 advanceautoparts.com
+advartiso.com
 advertising.com
 advertising.soundcloud.com
 advil.waze.com
@@ -4709,7 +4710,6 @@ cl.ly
 cl.s10.exct.net
 cl.s11.exct.net
 cl.s12.exct.net
-cl.s13.exct.net
 cl.s50.exct.net
 cl.s51.exct.net
 cl.s6.exct.net
@@ -4949,6 +4949,7 @@ cloudmail18.netcore.co.in
 cloudmail19.netcore.co.in
 cloudmail20.netcore.co.in
 cloudmail5.netcore.co.in
+cloudnaery.net
 cloudnairy.net
 cloudnary.net
 cloudnery.net
@@ -6193,6 +6194,7 @@ dokdo.in
 dolcegabbana.com
 dollarlink.net
 dollinx-hyperlink.vercel.app
+dolp.cc
 dolr.in
 domain-api.rebrandly.com
 domain.dot.tk
@@ -7122,7 +7124,6 @@ fandan.co
 fandom.com
 fandom.link
 fandw.me
-fanlink.to
 fanqienovel.com
 fansurl.com
 fantasy.premierleague.com
@@ -10725,6 +10726,7 @@ l.lonca.co
 l.mypad.in
 l.neqty.net
 l.nniq.co
+l.ouest-france.fr
 l.prageru.com
 l.qq.com
 l.swift.be
@@ -12853,6 +12855,7 @@ mkto-lon090058.com
 mkto-mlm10010008.com
 mkto-mlm10030005.com
 mkto-mlm10040018.com
+mkto-mlm20020026.com
 mkto-nld1010057.com
 mkto-nld1020084.com
 mkto-nld1020138.com
@@ -13701,6 +13704,7 @@ nodes2.cryptopia.co.nz
 nofnec.live
 nog.im
 nokia.ly
+nolong.su
 nolp.dhl.de
 nom77.one
 nonstoppartner.net
@@ -17574,6 +17578,7 @@ skrfabu.top
 skrill.com
 skro.in
 skroc.pl
+skru.in
 sks.snapchat.com
 sku.su
 skunk.im
@@ -23285,6 +23290,7 @@ x11.pw
 x1337x.ws
 x19.update.netease.com
 x1a.eu
+x2c.eu
 x2l.ir
 x2t.com
 x2y.me
