@@ -8992,6 +8992,7 @@
 @@||histori.ca^
 @@||history.com^
 @@||history.paypal.com^
+@@||hisweb.site^
 @@||hit.kg^
 @@||hit.me^
 @@||hitbtc.com^
@@ -10137,7 +10138,6 @@
 @@||jaga.link^
 @@||jaglil.com^
 @@||jagoan-hosting.online^
-@@||jalanpintas4d.com^
 @@||jali.me^
 @@||jalopnik.com^
 @@||jalurvip.co^
@@ -11455,6 +11455,7 @@
 @@||linktop.site^
 @@||linktr.ee^
 @@||linktrack.ihsansoloads.com^
+@@||linktransform.com^
 @@||linktrap.co^
 @@||linktw.in^
 @@||linkulb.com^

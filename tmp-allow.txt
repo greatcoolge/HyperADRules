@@ -4129,6 +4129,7 @@
 @@||hiroqr.com^
 @@||hisc.app^
 @@||histori.ca^
+@@||hisweb.site^
 @@||hit.kg^
 @@||hitomi.la^
 @@||hiturl.at^
@@ -4651,7 +4652,6 @@
 @@||jaga.link^
 @@||jaglil.com^
 @@||jagoan-hosting.online^
-@@||jalanpintas4d.com^
 @@||jali.me^
 @@||jalurvip.co^
 @@||jalurwild.win^
@@ -5616,6 +5616,7 @@
 @@||linktop.site^
 @@||linktr.ee^
 @@||linktrack.ihsansoloads.com^
+@@||linktransform.com^
 @@||linktrap.co^
 @@||linktw.in^
 @@||linkulb.com^
