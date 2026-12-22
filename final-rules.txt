@@ -550,7 +550,6 @@
 @@||8.ly^
 @@||8591.tw^
 @@||888df.com^
-@@||88nb.cc^
 @@||89bet69.cc^
 @@||89bet69.net^
 @@||8cc7.com^
@@ -960,7 +959,6 @@
 @@||ad0.me^
 @@||ad2.trafficgate.net^
 @@||ad5.eu^
-@@||ad7.biz^
 @@||ada.support^
 @@||ada2.in^
 @@||adage.com^
@@ -1198,6 +1196,7 @@
 @@||ah.my^
 @@||ahcdn.com^
 @@||ahd.ruten.com.tw^
+@@||ahmsg.us^
 @@||aholink.com^
 @@||ahoo.it^
 @@||ai-cdn.duba.net^
@@ -2547,14 +2546,18 @@
 @@||app.xiaomi.com^
 @@||app.zhuanzhuan.com^
 @@||app1a.gateway.portal.outreach.io^
+@@||app1a.outreach.io^
 @@||app1c.gateway.portal.outreach.io^
 @@||app1c.outreach.io^
 @@||app1e.gateway.portal.outreach.io^
 @@||app1e.outreach.io^
+@@||app1f.gateway.portal.outreach.io^
+@@||app1f.outreach.io^
 @@||app2.salesmanago.pl^
 @@||app2a.gateway.portal.outreach.io^
 @@||app2a.outreach.io^
 @@||app2c.gateway.portal.outreach.io^
+@@||app2c.outreach.io^
 @@||app3.salesmanago.pl^
 @@||app4.moovitapp.com^
 @@||app4cdn.moovitapp.com^
@@ -3093,6 +3096,7 @@
 @@||banners.livepartners.com^
 @@||banners.spiceworks.com^
 @@||baoyung.com^
+@@||bapi-01.moengage.com^
 @@||bapi-02.moengage.com^
 @@||bapi-04.moengage.com^
 @@||bapi.flipboard.com^
@@ -4716,6 +4720,7 @@
 @@||cl.s10.exct.net^
 @@||cl.s11.exct.net^
 @@||cl.s12.exct.net^
+@@||cl.s13.exct.net^
 @@||cl.s50.exct.net^
 @@||cl.s51.exct.net^
 @@||cl.s6.exct.net^
@@ -4781,7 +4786,6 @@
 @@||click.figma.com^
 @@||click.holidayinnclubemail.com^
 @@||click.icptrack.com^
-@@||click.idprotect.experian.com^
 @@||click.instantink.hpsmart.com^
 @@||click.justwatch.com^
 @@||click.klarna.de^
@@ -7130,6 +7134,7 @@
 @@||fandom.com^
 @@||fandom.link^
 @@||fandw.me^
+@@||fanlink.to^
 @@||fanqienovel.com^
 @@||fansurl.com^
 @@||fantasy.premierleague.com^
@@ -7855,6 +7860,7 @@
 @@||gdmf-ados.apple.com^
 @@||gdmf.apple.com^
 @@||gdown.baidu.com^
+@@||gdq.gg^
 @@||gds-vhs-drops-campaign-images.twitch.tv^
 @@||gdurl.com^
 @@||ge.tt^
@@ -9705,7 +9711,9 @@
 @@||imo.cx^
 @@||imop.com^
 @@||imp.i104546.net^
+@@||imp.i116503.net^
 @@||imp.i154272.net^
+@@||imp.i215020.net^
 @@||imp.i254217.net^
 @@||imp.i305175.net^
 @@||imp.i319830.net^
@@ -10868,6 +10876,7 @@
 @@||learndownload.adobe.com^
 @@||learning.school^
 @@||learnit.today^
+@@||leek.gg^
 @@||leenker.io^
 @@||lef.link^
 @@||legal.medium.com^
@@ -11030,6 +11039,7 @@
 @@||likelink.cz^
 @@||likes.fans^
 @@||likifi.com^
+@@||lil.ge^
 @@||lil.so^
 @@||lilbt.com^
 @@||lillink.net^
@@ -11778,7 +11788,6 @@
 @@||loli.io^
 @@||loli.net^
 @@||lolipoly.com^
-@@||lompat.xyz^
 @@||lonerwolf.co^
 @@||longurl.in^
 @@||look.com^
@@ -12835,6 +12844,7 @@
 @@||mkto-ab440036.com^
 @@||mkto-ab450015.com^
 @@||mkto-ab460165.com^
+@@||mkto-ab550140.com^
 @@||mkto-ab550184.com^
 @@||mkto-ab560068.com^
 @@||mkto-ab570052.com^
@@ -12843,6 +12853,7 @@
 @@||mkto-ab630042.com^
 @@||mkto-ab680085.com^
 @@||mkto-ab690132.com^
+@@||mkto-abm0229.com^
 @@||mkto-cs0007.com^
 @@||mkto-d0071.com^
 @@||mkto-h0163.com^
@@ -13608,7 +13619,6 @@
 @@||nfsurl.com^
 @@||nfw.cz^
 @@||ng.je^
-@@||ngers.org^
 @@||nghub.net^
 @@||nghymg.com^
 @@||nginx.org^
@@ -14626,6 +14636,7 @@
 @@||pellz.link^
 @@||pencetdulu.com^
 @@||pendo.io^
+@@||penguin88.vip^
 @@||penjagaudara.com^
 @@||pens.pe^
 @@||people-pa.googleapis.com^
@@ -15886,7 +15897,6 @@
 @@||redtube.com^
 @@||redu.it^
 @@||reducelnk.com^
-@@||redvt.cc^
 @@||reebok.com^
 @@||reel.io^
 @@||reelsdownload.net^
@@ -18612,7 +18622,6 @@
 @@||suite6.emarsys.net^
 @@||suite60.emarsys.net^
 @@||suite63.emarsys.net^
-@@||suite67-cf.emarsys.net^
 @@||suite7-cf.emarsys.net^
 @@||suite7.emarsys.net^
 @@||suite8.emarsys.net^
@@ -21047,6 +21056,7 @@
 @@||vipshort.in^
 @@||vipslot4d.site^
 @@||viraatlabs.com^
+@@||viralblade.com^
 @@||viraln.co^
 @@||viralpep.com^
 @@||viralurl.com^
@@ -21487,7 +21497,6 @@
 @@||whatismyipaddress.com^
 @@||whbk.io^
 @@||whcs.law^
-@@||wheel.to^
 @@||whereel.se^
 @@||whhd.gov.cn^
 @@||whi.ch^
@@ -23441,6 +23450,7 @@
 @@||xtr.bz^
 @@||xtre.me^
 @@||xub.me^
+@@||xuc88.club^
 @@||xueqiu.com^
 @@||xuite.net^
 @@||xunlei.com^
