@@ -1444,6 +1444,7 @@
 @@||apicache.vudu.com^
 @@||apigw.coles.com.au^
 @@||apihub.daum.net^
+@@||apikey.map.qq.com^
 @@||apimobile.lifelog.sonymobile.com^
 @@||apis.daum.net^
 @@||apis.google.com^

@@ -2430,6 +2430,7 @@
 @@||apicache.vudu.com^
 @@||apigw.coles.com.au^
 @@||apihub.daum.net^
+@@||apikey.map.qq.com^
 @@||apimobile.lifelog.sonymobile.com^
 @@||apis.daum.net^
 @@||apis.google.com^
@@ -3670,6 +3671,7 @@
 @@||bolstr.online^
 @@||bolt.dropbox.com^
 @@||boltsly.com^
+@@||bom.so^
 @@||bom88.store^
 @@||bomis.snap.com^
 @@||bonai.re^
@@ -7579,7 +7581,6 @@
 @@||fpt.microsoft.com^
 @@||fpt.one^
 @@||fpt.xbox.com^
-@@||fptlink.com^
 @@||fr-ca.gravatar.com^
 @@||fr-fr.about.flipboard.com^
 @@||fr-lb.ultimedia.com^
@@ -13188,7 +13189,6 @@
 @@||muangay.info^
 @@||mucho.li^
 @@||mucp.api.account.microsoft.com^
-@@||muj.me^
 @@||mullin.ax^
 @@||mulltee.com^
 @@||multcloud.com^
@@ -16862,7 +16862,6 @@
 @@||semrush.com^
 @@||semua2ada.com^
 @@||senate.gov^
-@@||senc.in^
 @@||sendgrid-secure.bluecore.com^
 @@||sendgrid.net^
 @@||sendinblue.hitbtc.com^
@@ -17433,7 +17432,6 @@
 @@||shrten.us^
 @@||shrter.de^
 @@||shrtfly.com^
-@@||shrtlist.com^
 @@||shrtlk.click^
 @@||shrtlnk.com^
 @@||shrtlr-two.vercel.app^
@@ -19118,7 +19116,6 @@
 @@||terashort.com^
 @@||terasi.net^
 @@||teratai888.ink^
-@@||terbar.ink^
 @@||terbukti.info^
 @@||teredo.ipv6.microsoft.com.nsatc.net^
 @@||teredo.ipv6.microsoft.com^

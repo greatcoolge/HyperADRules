@@ -2424,6 +2424,7 @@ api5-normal-sinfonlineb.fqnovel.com
 apicache.vudu.com
 apigw.coles.com.au
 apihub.daum.net
+apikey.map.qq.com
 apimobile.lifelog.sonymobile.com
 apis.daum.net
 apis.google.com
@@ -3664,6 +3665,7 @@ boldphoto.link
 bolstr.online
 bolt.dropbox.com
 boltsly.com
+bom.so
 bom88.store
 bomis.snap.com
 bonai.re
@@ -7573,7 +7575,6 @@ fpr.li
 fpt.microsoft.com
 fpt.one
 fpt.xbox.com
-fptlink.com
 fr-ca.gravatar.com
 fr-fr.about.flipboard.com
 fr-lb.ultimedia.com
@@ -13182,7 +13183,6 @@ mtxt.xyz
 muangay.info
 mucho.li
 mucp.api.account.microsoft.com
-muj.me
 mullin.ax
 mulltee.com
 multcloud.com
@@ -16856,7 +16856,6 @@ selnd.com
 semrush.com
 semua2ada.com
 senate.gov
-senc.in
 sendgrid-secure.bluecore.com
 sendgrid.net
 sendinblue.hitbtc.com
@@ -17427,7 +17426,6 @@ shrten.com
 shrten.us
 shrter.de
 shrtfly.com
-shrtlist.com
 shrtlk.click
 shrtlnk.com
 shrtlr-two.vercel.app
@@ -19112,7 +19110,6 @@ terakki.link
 terashort.com
 terasi.net
 teratai888.ink
-terbar.ink
 terbukti.info
 teredo.ipv6.microsoft.com
 teredo.ipv6.microsoft.com.nsatc.net
