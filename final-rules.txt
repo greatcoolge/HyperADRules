@@ -2553,7 +2553,6 @@
 @@||app1c.outreach.io^
 @@||app1e.gateway.portal.outreach.io^
 @@||app1e.outreach.io^
-@@||app1f.gateway.portal.outreach.io^
 @@||app1f.outreach.io^
 @@||app2.salesmanago.pl^
 @@||app2a.gateway.portal.outreach.io^
@@ -4722,7 +4721,6 @@
 @@||cl.s10.exct.net^
 @@||cl.s11.exct.net^
 @@||cl.s12.exct.net^
-@@||cl.s13.exct.net^
 @@||cl.s50.exct.net^
 @@||cl.s51.exct.net^
 @@||cl.s6.exct.net^
@@ -8951,6 +8949,7 @@
 @@||heroku.com^
 @@||herokuapp.com^
 @@||herokudns.com^
+@@||herramientas.marketingcubano.com^
 @@||hex.io^
 @@||heybit.link^
 @@||heylink.me^
@@ -12855,6 +12854,7 @@
 @@||mkto-ab440036.com^
 @@||mkto-ab450015.com^
 @@||mkto-ab460165.com^
+@@||mkto-ab530057.com^
 @@||mkto-ab550184.com^
 @@||mkto-ab560068.com^
 @@||mkto-ab570052.com^
@@ -14596,6 +14596,7 @@
 @@||pbs.ink^
 @@||pbs.org^
 @@||pbs.twimg.com^
+@@||pc-helper.xyz^
 @@||pc-magazin.de^
 @@||pc.xunlei.com^
 @@||pc24.app^
@@ -16477,7 +16478,6 @@
 @@||safeads.com.br^
 @@||safebrowsing.google.com^
 @@||safeelink.com^
-@@||safelink.pengembangsebelah.com^
 @@||safelinkconverter.com^
 @@||safelinkearn.com^
 @@||safelinking.net^
@@ -17048,6 +17048,7 @@
 @@||shlink.in^
 @@||shlink.io^
 @@||shlinks.site^
+@@||shln.io^
 @@||shln.me^
 @@||shlom.in^
 @@||shme.io^
@@ -17553,7 +17554,6 @@
 @@||sites.hscoscdn-ap1.net^
 @@||sites.hscoscdn-eu1.net^
 @@||sites.hscoscdn-na2.net^
-@@||sites.hscoscdn-na3.net^
 @@||sites.hscoscdn00.net^
 @@||sites.hscoscdn10.net^
 @@||sites.hscoscdn20.net^
