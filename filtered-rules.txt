@@ -5114,6 +5114,7 @@ com-verification.id
 com.com
 com.edgesuite.net
 comca.st
+come.ac
 come.biz.id
 comic.naver.com
 comic.nil.naver.com
@@ -6500,7 +6501,6 @@ eacdn.com
 earl.sh
 earn4link.in
 earn4url.com
-earnesst.website
 earnestwiles.com
 earnfly.net
 earnpays.com

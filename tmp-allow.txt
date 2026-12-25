@@ -2335,6 +2335,7 @@
 @@||coklat.vip^
 @@||collector-axa.cloud.ca.com^
 @@||comca.st^
+@@||come.ac^
 @@||come.biz.id^
 @@||comingurl.com^
 @@||commander1.com^
@@ -2981,7 +2982,6 @@
 @@||earl.sh^
 @@||earn4link.in^
 @@||earn4url.com^
-@@||earnesst.website^
 @@||earnestwiles.com^
 @@||earnfly.net^
 @@||earnpays.com^
