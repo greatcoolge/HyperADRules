@@ -1993,7 +1993,6 @@ amrep.org
 amritlink.xyz
 amtb.de
 amz.icu
-amz.run
 amz.tf
 amzn.asia
 amzn.com
@@ -2543,7 +2542,6 @@ app.winred.com
 app.xiaomi.com
 app.zhuanzhuan.com
 app1a.gateway.portal.outreach.io
-app1a.outreach.io
 app1c.gateway.portal.outreach.io
 app1c.outreach.io
 app1e.gateway.portal.outreach.io
@@ -2552,7 +2550,6 @@ app2.salesmanago.pl
 app2a.gateway.portal.outreach.io
 app2a.outreach.io
 app2c.gateway.portal.outreach.io
-app2c.outreach.io
 app3.salesmanago.pl
 app4.moovitapp.com
 app4cdn.moovitapp.com
@@ -3090,7 +3087,6 @@ banners.funimation.com
 banners.livepartners.com
 banners.spiceworks.com
 baoyung.com
-bapi-01.moengage.com
 bapi-02.moengage.com
 bapi-04.moengage.com
 bapi.flipboard.com
@@ -5273,6 +5269,7 @@ convertkit-mail3.com
 convertkit-mail4.com
 convertkit.com
 convertloom.com
+conviva.live
 cookcenter.info
 cookie.monster.com
 cookiebot.com
@@ -9711,10 +9708,8 @@ imo.cx
 imop.com
 imp.i104546.net
 imp.i154272.net
-imp.i215020.net
 imp.i254217.net
 imp.i305175.net
-imp.i319830.net
 imp.i326929.net
 imp.i346552.net
 imp.i384100.net
@@ -10476,6 +10471,7 @@ kf.org
 kf5.com
 kfd.pl
 kfrc.co
+kfurl.cn
 kg.games
 kgs.link
 kgs.yt
@@ -11635,6 +11631,7 @@ lmlicenses.wip4.adobe.com
 lmt.co
 lmt.sh
 lmy.de
+ln-k.me
 ln-s.ru
 ln.run
 ln24.ir
@@ -11683,6 +11680,7 @@ lnkx.link
 lnky.fr
 lnky.jp
 lnky.pk
+lnkz.at
 lnkz.my
 lnkz.us
 lnkzap.com
@@ -11805,6 +11803,7 @@ losangeles.cbslocal.com
 losangeles.daype.com
 lotustalk.com
 lou.ly
+love-url.com
 love.xbox.com
 lovelocals.us
 lovinlit.co
@@ -12844,7 +12843,6 @@ mkto-ab440026.com
 mkto-ab440036.com
 mkto-ab450015.com
 mkto-ab460165.com
-mkto-ab530057.com
 mkto-ab550184.com
 mkto-ab560068.com
 mkto-ab570052.com
@@ -14808,6 +14806,7 @@ pixel.nymag.com
 pixel.quantserve.com
 pixel.wp.com
 pixel.xin
+pixel2261.everesttech.net
 pixelfy.me
 pixelsdesign.net
 pixhost.to
@@ -15597,6 +15596,7 @@ quiturl.com
 quiturl.net
 qulixe.com
 quora.com
+qurrl.ink
 qut.to
 qutt.me
 qutt.us
@@ -17310,7 +17310,6 @@ shortrr.xyz
 shorts.codes
 shortshare.app
 shortslinks.com
-shortslinks.site
 shortstat.com
 shortster.net
 shortswitch.com
@@ -18617,7 +18616,6 @@ suite59.emarsys.net
 suite6.emarsys.net
 suite60.emarsys.net
 suite63.emarsys.net
-suite67-cf.emarsys.net
 suite7-cf.emarsys.net
 suite7.emarsys.net
 suite8.emarsys.net
@@ -19125,7 +19123,6 @@ testkitchen.huffingtonpost.com
 tetherlink.us
 texas-lands.org
 texas.gov
-texas88vvip.org
 texn.cc
 text.getpocket.com
 text2reach.lv
@@ -19927,7 +19924,6 @@ turner.com
 turnonthesubtitles.org
 turo.us
 turtl.ink
-turtlink.com
 tusfiles.net
 tuskqr.com
 tut.by
@@ -21006,7 +21002,6 @@ videos.vidible.tv
 videotxxx.com
 videyx.fun
 vidible.tv
-vidmy.fun
 vidoza.net
 vidtech.cbsinteractive.com
 vidto.me
@@ -23419,7 +23414,6 @@ xpdll.nirsoft.net
 xperiakeyboard.sonymobile.com
 xperialounge.sonymobile.com
 xplinks.com
-xpol.com.tr
 xpr.li
 xprrtupdate.com
 xprt.re
@@ -23871,6 +23865,7 @@ zyguer.com
 zynexly.com
 zynga.my
 zyp.to
+zyva.org
 zywv.us
 zz-tw.co
 zz.ee

@@ -890,7 +890,6 @@
 @@||amritlink.xyz^
 @@||amtb.de^
 @@||amz.icu^
-@@||amz.run^
 @@||amz.tf^
 @@||amzn.asia^
 @@||amzn.com^
@@ -1052,7 +1051,6 @@
 @@||app.veryimportantlink.com^
 @@||app.zhuanzhuan.com^
 @@||app1a.gateway.portal.outreach.io^
-@@||app1a.outreach.io^
 @@||app1c.gateway.portal.outreach.io^
 @@||app1c.outreach.io^
 @@||app1e.gateway.portal.outreach.io^
@@ -1061,7 +1059,6 @@
 @@||app2a.gateway.portal.outreach.io^
 @@||app2a.outreach.io^
 @@||app2c.gateway.portal.outreach.io^
-@@||app2c.outreach.io^
 @@||app3.salesmanago.pl^
 @@||appattest.apple.com^
 @@||appbitly.com^
@@ -1319,7 +1316,6 @@
 @@||bannercho.com^
 @@||banners.livepartners.com^
 @@||baoyung.com^
-@@||bapi-01.moengage.com^
 @@||bapi-02.moengage.com^
 @@||bapi-04.moengage.com^
 @@||baratun.de^
@@ -2158,7 +2154,6 @@
 @@||click.s.kohls.com^
 @@||click.s91.exacttarget.com^
 @@||click.sbisec.co.jp^
-@@||click.simba.taobao.com^
 @@||click.singoo.cc^
 @@||click.snapshat.com^
 @@||click.taobao.com^
@@ -2371,6 +2366,7 @@
 @@||convertkit-mail4.com^
 @@||convertkit.com^
 @@||convertloom.com^
+@@||conviva.live^
 @@||cookcenter.info^
 @@||coop.uk^
 @@||coop.voicecloud.cn^
@@ -4458,10 +4454,8 @@
 @@||imo.cx^
 @@||imp.i104546.net^
 @@||imp.i154272.net^
-@@||imp.i215020.net^
 @@||imp.i254217.net^
 @@||imp.i305175.net^
-@@||imp.i319830.net^
 @@||imp.i326929.net^
 @@||imp.i346552.net^
 @@||imp.i384100.net^
@@ -4864,6 +4858,7 @@
 @@||kf.org^
 @@||kfd.pl^
 @@||kfrc.co^
+@@||kfurl.cn^
 @@||kg.games^
 @@||kgs.link^
 @@||kgs.yt^
@@ -5725,6 +5720,7 @@
 @@||lmt.co^
 @@||lmt.sh^
 @@||lmy.de^
+@@||ln-k.me^
 @@||ln-s.ru^
 @@||ln.run^
 @@||ln24.ir^
@@ -5772,6 +5768,7 @@
 @@||lnky.fr^
 @@||lnky.jp^
 @@||lnky.pk^
+@@||lnkz.at^
 @@||lnkz.my^
 @@||lnkz.us^
 @@||lnkzap.com^
@@ -5826,6 +5823,7 @@
 @@||lorem.is^
 @@||losangeles.daype.com^
 @@||lou.ly^
+@@||love-url.com^
 @@||lovelocals.us^
 @@||lovinlit.co^
 @@||low-5.com^
@@ -6324,7 +6322,6 @@
 @@||mkto-ab440036.com^
 @@||mkto-ab450015.com^
 @@||mkto-ab460165.com^
-@@||mkto-ab530057.com^
 @@||mkto-ab550184.com^
 @@||mkto-ab560068.com^
 @@||mkto-ab570052.com^
@@ -7372,6 +7369,7 @@
 @@||pixel.everesttech.net^
 @@||pixel.link^
 @@||pixel.xin^
+@@||pixel2261.everesttech.net^
 @@||pixelfy.me^
 @@||pixpro.me^
 @@||pj.pizza^
@@ -7792,6 +7790,7 @@
 @@||quiturl.com^
 @@||quiturl.net^
 @@||qulixe.com^
+@@||qurrl.ink^
 @@||qut.to^
 @@||qutt.me^
 @@||qutt.us^
@@ -8804,7 +8803,6 @@
 @@||shorts.codes^
 @@||shortshare.app^
 @@||shortslinks.com^
-@@||shortslinks.site^
 @@||shortstat.com^
 @@||shortster.net^
 @@||shortswitch.com^
@@ -9520,7 +9518,6 @@
 @@||suite6.emarsys.net^
 @@||suite60.emarsys.net^
 @@||suite63.emarsys.net^
-@@||suite67-cf.emarsys.net^
 @@||suite7-cf.emarsys.net^
 @@||suite7.emarsys.net^
 @@||suite8.emarsys.net^
@@ -9805,7 +9802,6 @@
 @@||terijoss.com^
 @@||tetherlink.us^
 @@||texas-lands.org^
-@@||texas88vvip.org^
 @@||texn.cc^
 @@||text2reach.lv^
 @@||textapproved.com^
@@ -10392,7 +10388,6 @@
 @@||turnonthesubtitles.org^
 @@||turo.us^
 @@||turtl.ink^
-@@||turtlink.com^
 @@||tuskqr.com^
 @@||tv.sohu.com^
 @@||tv.xunlei.com^
@@ -11092,7 +11087,6 @@
 @@||videos.porsche.com^
 @@||videotxxx.com^
 @@||videyx.fun^
-@@||vidmy.fun^
 @@||vidzsb.com^
 @@||view.email.nzz.ch^
 @@||view.helpline-app.com^
@@ -11703,7 +11697,6 @@
 @@||xp-cdn.apple.com^
 @@||xp.apple.com^
 @@||xplinks.com^
-@@||xpol.com.tr^
 @@||xpr.li^
 @@||xprrtupdate.com^
 @@||xprt.re^
@@ -12039,6 +12032,7 @@
 @@||zynexly.com^
 @@||zynga.my^
 @@||zyp.to^
+@@||zyva.org^
 @@||zywv.us^
 @@||zz-tw.co^
 @@||zz.gd^
