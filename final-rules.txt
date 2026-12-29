@@ -2081,6 +2081,7 @@
 @@||ant.design^
 @@||antfin.com^
 @@||antiadblockcore.org^
+@@||antinawala.team^
 @@||anurl.com^
 @@||anvil.opentok.com^
 @@||anx.io^
@@ -2427,6 +2428,7 @@
 @@||api3.weather.com^
 @@||api5-normal-sinfonlineb.fqnovel.com^
 @@||apicache.vudu.com^
+@@||apiguinee.org^
 @@||apigw.coles.com.au^
 @@||apihub.daum.net^
 @@||apikey.map.qq.com^
@@ -11093,6 +11095,7 @@
 @@||link.axios.com^
 @@||link.caripvcard.com^
 @@||link.cc^
+@@||link.chanrobotics.org^
 @@||link.climatemessengers.ca^
 @@||link.cnr.it^
 @@||link.colborlight.com^
@@ -15879,6 +15882,7 @@
 @@||redirector.googlevideo.com^
 @@||redirector.gvt1.com^
 @@||redirects.ca^
+@@||redirectthisclick.buzz^
 @@||redirigere.com^
 @@||redirme.com^
 @@||redly.vip^
@@ -19095,7 +19099,6 @@
 @@||terakki.link^
 @@||terashort.com^
 @@||terasi.net^
-@@||teratai888.ink^
 @@||terbukti.info^
 @@||teredo.ipv6.microsoft.com.nsatc.net^
 @@||teredo.ipv6.microsoft.com^
@@ -19849,6 +19852,7 @@
 @@||tryaiseo.com^
 @@||trybitly.com^
 @@||trydevi.to^
+@@||tryedesign.com^
 @@||trymongodb.com^
 @@||trynggi.com^
 @@||trynw.net.cutestat.com^
@@ -20436,7 +20440,6 @@
 @@||url2s.com^
 @@||url302x.icu^
 @@||url302x.top^
-@@||url4.eu^
 @@||url4.uk^
 @@||url5.eu^
 @@||url5.org^
