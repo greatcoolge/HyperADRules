@@ -1128,6 +1128,7 @@
 @@||arttrk.com^
 @@||arurl.us^
 @@||arus.cc^
+@@||arwf.org^
 @@||aryenmotors.com^
 @@||asap.to^
 @@||asc.cool^
@@ -2266,7 +2267,6 @@
 @@||cloudnary.net^
 @@||cloudnery.net^
 @@||cloudradar.net^
-@@||clourls.com^
 @@||clpr.tn^
 @@||clps.app^
 @@||clr.tax^
@@ -3407,7 +3407,6 @@
 @@||fluub.de^
 @@||flx.to^
 @@||fly.yt^
-@@||fly4win.com^
 @@||flys.pw^
 @@||flyurls.com^
 @@||fmurl.cc^
@@ -3686,6 +3685,7 @@
 @@||github.store^
 @@||gitlab.cn^
 @@||gitlab.com^
+@@||giv.red^
 @@||givecharleston.org^
 @@||gizmo.do^
 @@||gj.al^
@@ -6135,6 +6135,7 @@
 @@||mdsh.io^
 @@||me-l.co^
 @@||me-qr.com^
+@@||me-short-link.com^
 @@||me-url.com^
 @@||me.sv^
 @@||me2.do^
@@ -6826,9 +6827,7 @@
 @@||nstool.netease.com^
 @@||nsu.pe.cutestat.com^
 @@||nswroads.work^
-@@||ntalij.com^
 @@||ntap.com^
-@@||ntbk.tr^
 @@||ntbx.ir^
 @@||ntck.co^
 @@||ntlink.co^
@@ -9984,6 +9983,7 @@
 @@||tinyurlz.co^
 @@||tinyvid.io^
 @@||tinyvnn.com^
+@@||tinyy.me^
 @@||tinyy.xyz^
 @@||tipeos.com^
 @@||tiplink.ru^

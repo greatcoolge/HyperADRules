@@ -2700,6 +2700,7 @@
 @@||arurl.us^
 @@||arus.cc^
 @@||arv.us^
+@@||arwf.org^
 @@||aryenmotors.com^
 @@||as.com^
 @@||as.flipboard.com^
@@ -4969,7 +4970,6 @@
 @@||cloudopenlabs.huawei.com^
 @@||cloudradar.net^
 @@||cloudservices.roku.com^
-@@||clourls.com^
 @@||clova-blog.line.me^
 @@||clova.line.me^
 @@||clpr.tn^
@@ -7437,7 +7437,6 @@
 @@||fluub.de^
 @@||flx.to^
 @@||fly.yt^
-@@||fly4win.com^
 @@||flys.pw^
 @@||flyurls.com^
 @@||fm.tuba.pl^
@@ -8060,6 +8059,7 @@
 @@||gitlab.cn^
 @@||gitlab.com^
 @@||gitter.im^
+@@||giv.red^
 @@||givecharleston.org^
 @@||gizbot.com^
 @@||gizmo.do^
@@ -12478,6 +12478,7 @@
 @@||me-en.kaspersky.com^
 @@||me-l.co^
 @@||me-qr.com^
+@@||me-short-link.com^
 @@||me-url.com^
 @@||me.ign.com^
 @@||me.kaspersky.com^
@@ -13826,10 +13827,8 @@
 @@||nt.me^
 @@||nt2.ele.me^
 @@||nt3.ggpht.com^
-@@||ntalij.com^
 @@||ntalker.com^
 @@||ntap.com^
-@@||ntbk.tr^
 @@||ntbx.ir^
 @@||ntck.co^
 @@||ntlink.co^
@@ -19377,6 +19376,7 @@
 @@||tinyurlz.co^
 @@||tinyvid.io^
 @@||tinyvnn.com^
+@@||tinyy.me^
 @@||tinyy.xyz^
 @@||tip.daum.net^
 @@||tipeos.com^
