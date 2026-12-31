@@ -3093,6 +3093,8 @@
 @@||ctldl.windowsupdate.com^
 @@||ctrip.com^
 @@||cts.businesswire.com^
+@@||cu-cn-north00001.gala.convection.cn^
+@@||cu-cn-north00002.gala.convection.cn^
 @@||cu.ac.bd^
 @@||cubestat.com^
 @@||cupfox.app^
@@ -6509,6 +6511,7 @@
 @@||mat1.gtimg.com^
 @@||match.com^
 @@||matchinguu.com^
+@@||mathtype.cn^
 @@||matlab.mathworks.com^
 @@||mavrev.com^
 @@||maxcdn.bootstrapcdn.com^
