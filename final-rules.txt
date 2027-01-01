@@ -551,6 +551,7 @@
 @@||8.ly^
 @@||8591.tw^
 @@||888df.com^
+@@||88win.link^
 @@||89bet69.cc^
 @@||89bet69.net^
 @@||8cc7.com^
@@ -1113,6 +1114,7 @@
 @@||adservice.google.no^
 @@||adservice.google.pl^
 @@||adservice.google.ro^
+@@||adservice.google.rs^
 @@||adservice.google.ru^
 @@||adservice.google.se^
 @@||adservice.google.sk^
@@ -2872,7 +2874,6 @@
 @@||auditude.com^
 @@||audownload.windowsupdate.nsatc.net^
 @@||augustinus.digital^
-@@||aumtrack.com^
 @@||auni.telecome.cn^
 @@||aur.li^
 @@||auroracoin.org^
@@ -3672,6 +3673,7 @@
 @@||bonap.it^
 @@||bonsaifreespins.com^
 @@||bonsaiyamasignup.com^
+@@||boob.city^
 @@||boofola.link^
 @@||book-secure.com^
 @@||book.daum.net^
@@ -4715,6 +4717,7 @@
 @@||cl.s10.exct.net^
 @@||cl.s11.exct.net^
 @@||cl.s12.exct.net^
+@@||cl.s13.exct.net^
 @@||cl.s4.exct.net^
 @@||cl.s50.exct.net^
 @@||cl.s51.exct.net^
@@ -4799,6 +4802,7 @@
 @@||click.mfilter.net^
 @@||click.mlsend.com^
 @@||click.myctm.canadiantire.ca^
+@@||click.mz.simba.taobao.com^
 @@||click.o.delta.com^
 @@||click.ps^
 @@||click.pstmrk.it^
@@ -6706,7 +6710,6 @@
 @@||eloqua.com^
 @@||elpais.com^
 @@||elrsx.com^
-@@||els-cdn.exponea.com^
 @@||elsevier.com^
 @@||elu.gr^
 @@||elurl.com^
@@ -7900,6 +7903,7 @@
 @@||genius.com^
 @@||geniuslink.com^
 @@||geniusqr.io^
+@@||genlink.me^
 @@||genshin.hoyoverse.com^
 @@||genuine.adobe.com^
 @@||genvalo.com^
@@ -9724,7 +9728,7 @@
 @@||imh.s2.qa1.exacttarget.com^
 @@||imo.cx^
 @@||imop.com^
-@@||imp.i104546.net^
+@@||imp.i154272.net^
 @@||imp.i215020.net^
 @@||imp.i254217.net^
 @@||imp.i305175.net^
@@ -11422,7 +11426,6 @@
 @@||linksable.to^
 @@||linksaffiliate.com^
 @@||linksbr.com.br^
-@@||linksc.click^
 @@||linkscop.me^
 @@||linksdr.com^
 @@||linksdude.com^
@@ -11954,11 +11957,13 @@
 @@||m-s6iau.custobar.com^
 @@||m-sdcm5.custobar.com^
 @@||m-sgd5h.custobar.com^
+@@||m-so.custobar.com^
 @@||m-szy.custobar.com^
 @@||m-tfe.custobar.com^
 @@||m-tmsif.custobar.com^
 @@||m-tp3tv.custobar.com^
 @@||m-vq63s.custobar.com^
+@@||m-zwhsc.custobar.com^
 @@||m.104.com.tw^
 @@||m.1234567.com.cn^
 @@||m.123movies.to^
@@ -12852,7 +12857,6 @@
 @@||mkto-ab430187.com^
 @@||mkto-ab440026.com^
 @@||mkto-ab460165.com^
-@@||mkto-ab530057.com^
 @@||mkto-ab550184.com^
 @@||mkto-ab560068.com^
 @@||mkto-ab570052.com^
@@ -12900,7 +12904,6 @@
 @@||mkto-sj320080.com^
 @@||mkto-sjh0084.com^
 @@||mkto-sji0183.com^
-@@||mkto-sjo0288.com^
 @@||mkto-sn020063.com^
 @@||mkto-sn040166.com^
 @@||mkto-test.com^
@@ -15899,6 +15902,7 @@
 @@||redtolnk.com^
 @@||redtube.com^
 @@||redu.it^
+@@||reduced.to^
 @@||reducelnk.com^
 @@||reebok.com^
 @@||reel.io^
@@ -17038,7 +17042,6 @@
 @@||shlink-app.ifo.am^
 @@||shlink.in^
 @@||shlink.io^
-@@||shln.io^
 @@||shln.me^
 @@||shlom.in^
 @@||shme.io^
@@ -17541,7 +17544,6 @@
 @@||sites.hscoscdn-ap1.net^
 @@||sites.hscoscdn-eu1.net^
 @@||sites.hscoscdn-na2.net^
-@@||sites.hscoscdn-na3.net^
 @@||sites.hscoscdn00.net^
 @@||sites.hscoscdn10.net^
 @@||sites.hscoscdn20.net^
@@ -18609,6 +18611,7 @@
 @@||suite5.emarsys.net^
 @@||suite50.emarsys.net^
 @@||suite51.emarsys.net^
+@@||suite52-cf.emarsys.net^
 @@||suite52.emarsys.net^
 @@||suite54-cf.emarsys.net^
 @@||suite54.emarsys.net^
@@ -20196,6 +20199,7 @@
 @@||uni.ms^
 @@||unibytes.com^
 @@||unicycle.to^
+@@||unilever.demdex.net^
 @@||unim.ma^
 @@||unimma.link^
 @@||union-click.jd.com^
@@ -20485,6 +20489,7 @@
 @@||urlchecker.info^
 @@||urlco.co^
 @@||urlcort.com^
+@@||urlcover.com^
 @@||urlcrop.com^
 @@||urlcut.at^
 @@||urlcut.ch^
@@ -20504,7 +20509,6 @@
 @@||urlflea.com^
 @@||urlforyou.com^
 @@||urlgeni.us^
-@@||urlgit.com^
 @@||urlgo.fr^
 @@||urlhaus.abuse.ch^
 @@||urlhub-rouge.vercel.app^
@@ -23304,7 +23308,6 @@
 @@||x1337x.ws^
 @@||x19.update.netease.com^
 @@||x1a.eu^
-@@||x2c.eu^
 @@||x2l.ir^
 @@||x2t.com^
 @@||x2y.me^
@@ -23468,7 +23471,6 @@
 @@||xxx-image.com^
 @@||xxxdwz.cc^
 @@||xxxdwz.co^
-@@||xxxdwz.com^
 @@||xxxl.ink^
 @@||xy.ar^
 @@||xycdn.com.gslb.kuiniuca.com^
