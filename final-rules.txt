@@ -2550,11 +2550,9 @@
 @@||app.xiaomi.com^
 @@||app.zhuanzhuan.com^
 @@||app1a.gateway.portal.outreach.io^
-@@||app1a.outreach.io^
 @@||app1c.outreach.io^
 @@||app1e.gateway.portal.outreach.io^
 @@||app1e.outreach.io^
-@@||app1f.outreach.io^
 @@||app2.salesmanago.pl^
 @@||app2a.gateway.portal.outreach.io^
 @@||app2a.outreach.io^
@@ -3095,7 +3093,6 @@
 @@||banners.livepartners.com^
 @@||banners.spiceworks.com^
 @@||baoyung.com^
-@@||bapi-01.moengage.com^
 @@||bapi-02.moengage.com^
 @@||bapi-04.moengage.com^
 @@||bapi.flipboard.com^
@@ -4716,6 +4713,7 @@
 @@||cl.s10.exct.net^
 @@||cl.s11.exct.net^
 @@||cl.s12.exct.net^
+@@||cl.s13.exct.net^
 @@||cl.s4.exct.net^
 @@||cl.s50.exct.net^
 @@||cl.s51.exct.net^
@@ -5279,7 +5277,6 @@
 @@||convertkit-mail4.com^
 @@||convertkit.com^
 @@||convertloom.com^
-@@||conviva.live^
 @@||cookcenter.info^
 @@||cookie.monster.com^
 @@||cookiebot.com^
@@ -5532,6 +5529,7 @@
 @@||custom.bnc.lt^
 @@||customerevents.netflix.com^
 @@||customtraffic.impactradius.com^
+@@||customurlshortener.com^
 @@||cut-ly.com^
 @@||cut.by^
 @@||cut.gl^
@@ -9727,10 +9725,8 @@
 @@||imo.cx^
 @@||imop.com^
 @@||imp.i154272.net^
-@@||imp.i215020.net^
 @@||imp.i254217.net^
 @@||imp.i305175.net^
-@@||imp.i319830.net^
 @@||imp.i326929.net^
 @@||imp.i346552.net^
 @@||imp.i384100.net^
@@ -11955,6 +11951,7 @@
 @@||m-sdcm5.custobar.com^
 @@||m-sgd5h.custobar.com^
 @@||m-so.custobar.com^
+@@||m-swt.custobar.com^
 @@||m-szy.custobar.com^
 @@||m-tfe.custobar.com^
 @@||m-tmsif.custobar.com^
@@ -13485,7 +13482,6 @@
 @@||nej.md^
 @@||nejmqianyan.cn^
 @@||neo.am^
-@@||neoengage-va-cdn.exponea.com^
 @@||neonslug.com^
 @@||neontools.io^
 @@||neoplanet.snap.com^
@@ -15868,6 +15864,7 @@
 @@||redirect357.tagcommander.com^
 @@||redirect378.tagcommander.com^
 @@||redirect380.tagcommander.com^
+@@||redirect381.tagcommander.com^
 @@||redirect384.tagcommander.com^
 @@||redirect39.tagcommander.com^
 @@||redirect398.tagcommander.com^
@@ -17120,6 +17117,7 @@
 @@||short.neos.eu^
 @@||short.organicweb.top^
 @@||short.ovh^
+@@||short.pe^
 @@||short.php8developer.com^
 @@||short.profi.lv^
 @@||short.razinj.com^
@@ -18625,7 +18623,6 @@
 @@||suite6.emarsys.net^
 @@||suite60.emarsys.net^
 @@||suite63.emarsys.net^
-@@||suite67-cf.emarsys.net^
 @@||suite7.emarsys.net^
 @@||suite8.emarsys.net^
 @@||suite9.emarsys.net^
